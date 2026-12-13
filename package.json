@@ -1,0 +1,17 @@
+{
+  "name": "datadriven-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A single-source-of-truth CRM for Aguja Negra, an invented tattoo studio in Madrid.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0",
+    "next": "^15.5.9",
+    "react": "^19.1.2",
+    "react-dom": "^19.1.2"
+  }
+}
