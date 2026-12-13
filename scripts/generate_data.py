@@ -218,6 +218,16 @@ for p in clients:
 for p in prospect_bookers:
     booking_row(p, "consultation", rand_date(), random.choice(["completed", "completed", "no_show"]))
 
+# A cohort of recent first-timers (first tattoo in the last ~3 months), so the
+# onboarding and touch-up audiences are not empty
+recent = add(24)
+for p in recent:
+    first = END - timedelta(days=random.randint(12, 95))
+    if random.random() < 0.6:
+        booking_row(p, "consultation", first - timedelta(days=random.randint(10, 30)), "completed")
+    booking_row(p, "session", first.replace(hour=random.choice([11, 16, 18])), "completed", piece=f"PC-{random.randint(1000, 9999)}")
+clients.extend(recent)
+
 # The two-email clients: their later bookings use the alternative address (same phone)
 for p in two_email_clients:
     rows = [r for r, t in zip(bookings, truth) if t[2] == p["pid"]]

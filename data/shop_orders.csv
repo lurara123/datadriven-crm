@@ -1,151 +1,151 @@
 order_id,customer_email,ordered_at,product,qty,amount_eur,newsletter
-WEB-50001,Lmartin889@example.com ,03/06/2023,Signed flash print,1,35.00,true
-WEB-50002,ADRIAN.SANZ51@EXAMPLE.NET,05/07/2024,Aftercare balm 50ml,1,14.00,
-WEB-50003,lsanz95@example.com,25/06/2024,Aftercare balm 50ml,1,14.00,false
-WEB-50004,aortega99@example.com,07/04/2024,Studio tote bag,1,18.00,false
-WEB-50005,Adrian.dominguez7@example.com ,13/09/2023,Aftercare balm 100ml,1,22.00,true
-WEB-50006,lucas.jimenez64@example.com,29/11/2025,Gift card 100,1,100.00,true
-WEB-50007,arodriguez97@example.net,14/08/2025,Gift card 100,1,100.00,true
-WEB-50008,lgomez96@example.org,28/02/2025,Gift card 50,1,50.00,true
-WEB-50009,Julia.martinez37@example.com ,03/08/2023,Studio tote bag,1,18.00,true
-WEB-50010,andrea.fernandez81@example.net,11/09/2026,Aftercare balm 100ml,1,22.00,false
-WEB-50011,paula.torres46@example.net,17/08/2024,Aftercare balm 50ml,1,14.00,false
-WEB-50012,Jorge.castro59@example.org ,12/05/2025,Fragrance-free wash,1,9.50,true
-WEB-50013,pablo.iglesias20@example.com,06/01/2025,Gift card 50,1,50.00,
-WEB-50014,sgarrido80@example.com,05/12/2024,Aftercare balm 100ml,1,22.00,true
-WEB-50015,  andres.fernandez@example.net,02/10/2024,Fragrance-free wash,1,9.50,false
-WEB-50016,DANIEL.ORTIZ@EXAMPLE.COM,06/05/2024,Fragrance-free wash,1,9.50,false
-WEB-50017,Sergio.vazquez70@example.org ,15/11/2023,Fragrance-free wash,1,9.50,true
-WEB-50018,Andrea.alvarez@example.net ,06/03/2023,SPF50 tattoo stick,1,16.00,false
-WEB-50019,NNAVARRO99@EXAMPLE.NET,26/08/2026,Fragrance-free wash,1,9.50,true
-WEB-50020,jorge_lozano@example.net,03/03/2025,Aftercare balm 100ml,1,22.00,false
-WEB-50021,aitana.diaz90@example.net,07/10/2024,SPF50 tattoo stick,1,16.00,true
-WEB-50022,TOMAS.NUNEZ64@EXAMPLE.NET,30/07/2024,SPF50 tattoo stick,1,16.00,false
-WEB-50023,maria.morales@example.com,29/09/2024,Aftercare balm 50ml,1,14.00,true
-WEB-50024,rgil95@example.com,25/02/2024,Fragrance-free wash,1,9.50,
-WEB-50025,CARMEN.NAVARRO@EXAMPLE.COM,17/10/2025,Aftercare balm 100ml,1,22.00,true
-WEB-50026,Adrian.fernandez10@example.com ,25/07/2023,SPF50 tattoo stick,1,16.00,true
-WEB-50027,Begona.castillo@example.net ,19/08/2023,Gift card 50,1,50.00,false
-WEB-50028,ralonso501@example.net,23/06/2026,Aftercare balm 50ml,1,14.00,
-WEB-50029,diego_sanz@example.org,31/05/2025,Signed flash print,1,35.00,false
-WEB-50030,lucia_serrano@example.org,11/09/2026,Signed flash print,1,35.00,false
-WEB-50031,scastro71@example.net,24/02/2024,Fragrance-free wash,1,9.50,false
-WEB-50032,IFERNANDEZ70@EXAMPLE.COM,24/03/2026,SPF50 tattoo stick,1,16.00,true
-WEB-50033,idominguez98@example.net,11/04/2024,Signed flash print,1,35.00,false
-WEB-50034,mateo_perez@example.net,14/07/2026,Signed flash print,1,35.00,true
-WEB-50035,sofia_medina@example.net,10/04/2023,Gift card 100,1,100.00,
-WEB-50036,Tomas_sanz@example.com ,05/03/2026,Gift card 100,1,100.00,true
-WEB-50037,oscar.santos57@example.com,09/06/2025,Signed flash print,1,35.00,true
-WEB-50038,  rgutierrez74@example.net,22/03/2023,Gift card 100,1,100.00,true
-WEB-50039,Ivan.garcia@example.org ,13/10/2026,Aftercare balm 50ml,1,14.00,true
-WEB-50040,valeria_navarro@example.net,14/03/2026,SPF50 tattoo stick,1,16.00,true
-WEB-50041,Noa.ramos@example.org ,19/08/2024,Fragrance-free wash,1,9.50,
-WEB-50042,LBLANCO88@EXAMPLE.NET,11/01/2023,Gift card 100,1,100.00,false
-WEB-50043,iserrano98@example.com,04/05/2023,SPF50 tattoo stick,1,16.00,false
-WEB-50044,JIMENA.BLANCO@EXAMPLE.ORG,31/03/2026,Gift card 100,1,100.00,true
-WEB-50045,aitana.garrido69@example.org,17/07/2024,Aftercare balm 50ml,1,14.00,
-WEB-50046,asuarez89@example.com,06/11/2025,Signed flash print,1,35.00,true
-WEB-50047,ruben.diaz96@example.com,31/07/2024,Gift card 100,1,100.00,true
-WEB-50048,Ivan.molina@example.org ,11/11/2025,Gift card 100,1,100.00,false
-WEB-50049,IVAN.MUNOZ88@EXAMPLE.ORG,30/01/2025,Studio tote bag,1,18.00,true
-WEB-50050,SOFIA.ORTEGA@EXAMPLE.NET,07/02/2024,Signed flash print,1,35.00,false
-WEB-50051,NEREA.ORTEGA@EXAMPLE.ORG,16/04/2023,Gift card 100,1,100.00,true
-WEB-50052,familia.lozano20@example.net,06/01/2026,Signed flash print,1,35.00,true
-WEB-50053,lgonzalez86@example.net,27/10/2024,Signed flash print,1,35.00,true
-WEB-50054,diego.castro@example.net,29/05/2023,Gift card 100,1,100.00,false
-WEB-50055,asanchez85@example.net,02/05/2024,Aftercare balm 50ml,1,14.00,true
-WEB-50056,AGUERRERO98@EXAMPLE.COM,16/05/2026,Aftercare balm 100ml,1,22.00,true
-WEB-50057,ruben.suarez16@example.com,02/05/2023,Signed flash print,1,35.00,true
-WEB-50058,paula.blanco15@example.net,24/12/2023,Studio tote bag,1,18.00,true
-WEB-50059,PAULA.SANCHEZ36@EXAMPLE.ORG,17/08/2024,Studio tote bag,1,18.00,false
-WEB-50060,Mdiaz80@example.org ,04/11/2026,Gift card 100,1,100.00,true
-WEB-50061,JAVIER_JIMENEZ@EXAMPLE.NET,13/04/2023,SPF50 tattoo stick,1,16.00,true
-WEB-50062,IKER_MARIN@EXAMPLE.COM,30/04/2025,Gift card 50,1,50.00,true
-WEB-50063,iker_marin@example.com,08/03/2023,Signed flash print,1,35.00,true
-WEB-50064,acano95@example.com,29/09/2024,Fragrance-free wash,1,9.50,true
-WEB-50065,acano95@example.com,17/06/2024,Signed flash print,1,35.00,true
-WEB-50066,iortiz72@example.net,26/07/2026,Fragrance-free wash,1,9.50,
-WEB-50067,  ocortes95@example.net,05/10/2024,Studio tote bag,1,18.00,true
-WEB-50068,david.castillo15@example.com,31/05/2025,Gift card 50,1,50.00,false
-WEB-50069,hugo.castillo46@example.org,07/08/2025,Studio tote bag,1,18.00,false
-WEB-50070,ANDREA.LOZANO45@EXAMPLE.NET,11/06/2026,Aftercare balm 50ml,1,14.00,true
-WEB-50071,Andrea.lozano45@example.net ,02/03/2024,Gift card 100,1,100.00,true
-WEB-50072,Sergio.cano49@example.org ,04/04/2025,Aftercare balm 50ml,1,14.00,true
-WEB-50073,SERGIO.CANO49@EXAMPLE.ORG,05/03/2026,Fragrance-free wash,1,9.50,true
-WEB-50074,nerea.nunez45@example.org,11/01/2026,Studio tote bag,1,18.00,false
-WEB-50075,NEREA.NUNEZ45@EXAMPLE.ORG,05/12/2026,Gift card 100,1,100.00,false
-WEB-50076,IRENE_SANZ@EXAMPLE.ORG,03/04/2024,Gift card 100,1,100.00,false
-WEB-50077,irene_sanz@example.org,31/08/2025,Gift card 50,1,50.00,false
-WEB-50078,  leo_gonzalez@example.net,07/01/2026,Studio tote bag,1,18.00,true
-WEB-50079,VALERIA_FERNANDEZ@EXAMPLE.ORG,26/12/2024,Signed flash print,1,35.00,true
-WEB-50080,Valeria_fernandez@example.org ,03/07/2024,Aftercare balm 100ml,1,22.00,true
-WEB-50081,ramon_martinez@example.com,10/11/2026,Gift card 100,1,100.00,true
-WEB-50082,ramon_martinez@example.com,19/05/2026,SPF50 tattoo stick,1,16.00,true
-WEB-50083,Agonzalez83@example.org ,15/02/2023,Aftercare balm 100ml,1,22.00,true
-WEB-50084,Leo_rodriguez@example.org ,17/05/2024,Signed flash print,1,35.00,false
-WEB-50085,GONZALO.LOZANO96@EXAMPLE.NET,12/05/2024,Fragrance-free wash,1,9.50,true
-WEB-50086,ainhoa.gil@example.net,07/10/2023,Gift card 100,1,100.00,false
-WEB-50087,AINHOA.GIL@EXAMPLE.NET,28/01/2023,Aftercare balm 100ml,1,22.00,false
-WEB-50088,ramon.sanz@example.com,06/05/2025,Fragrance-free wash,1,9.50,false
-WEB-50089,RAUL_RAMOS@EXAMPLE.COM,02/10/2026,SPF50 tattoo stick,1,16.00,
-WEB-50090,Alba.castro28@example.com ,14/03/2026,SPF50 tattoo stick,1,16.00,true
-WEB-50091,valeria.gonzalez@example.net,21/04/2023,Studio tote bag,1,18.00,true
-WEB-50092,Aprieto83@example.com ,20/09/2023,Fragrance-free wash,1,9.50,
-WEB-50093,Aprieto83@example.com ,25/08/2024,Fragrance-free wash,1,9.50,true
-WEB-50094,Aramos82@example.org ,03/05/2024,Studio tote bag,1,18.00,
-WEB-50095,ines.gonzalez30@example.com,25/06/2026,Signed flash print,1,35.00,false
-WEB-50096,RAUL_RAMIREZ@EXAMPLE.NET,21/03/2025,Studio tote bag,1,18.00,true
-WEB-50097,  raul_ramirez@example.net,04/09/2024,Aftercare balm 50ml,1,14.00,true
-WEB-50098,JULIA_GARCIA@EXAMPLE.COM,27/10/2023,SPF50 tattoo stick,1,16.00,true
-WEB-50099,ruben_ortega@example.net,23/06/2026,Signed flash print,1,35.00,true
-WEB-50100,ruben_ortega@example.net,27/02/2023,Fragrance-free wash,1,9.50,true
-WEB-50101,galonso81@example.net,27/07/2024,Fragrance-free wash,1,9.50,false
-WEB-50102,galonso81@example.net,20/04/2024,Studio tote bag,1,18.00,false
-WEB-50103,ainhoa_ramirez@example.com,29/11/2025,Gift card 100,1,100.00,
-WEB-50104,marta_delgado@example.com,19/02/2025,Aftercare balm 50ml,1,14.00,true
-WEB-50105,irene.alonso@example.net,01/06/2023,Aftercare balm 100ml,1,22.00,false
-WEB-50106,marcos.ruiz@example.net,03/01/2024,SPF50 tattoo stick,1,16.00,true
-WEB-50107,IRENE.TORRES@EXAMPLE.ORG,30/07/2025,Aftercare balm 100ml,1,22.00,false
-WEB-50108,paula.rodriguez@example.org,05/02/2023,Gift card 50,1,50.00,true
-WEB-50109,MMUNOZ95@EXAMPLE.NET,23/07/2023,Aftercare balm 100ml,1,22.00,
-WEB-50110,mgonzalez88@example.net,14/02/2024,Gift card 100,1,100.00,true
-WEB-50111,Nmorales95@example.net ,29/10/2026,SPF50 tattoo stick,1,16.00,true
-WEB-50112,  nmorales95@example.net,05/12/2025,Studio tote bag,1,18.00,true
-WEB-50113,INAVARRO98@EXAMPLE.ORG,23/08/2024,Gift card 50,1,50.00,true
-WEB-50114,claudia.navarro7@example.net,26/10/2025,Fragrance-free wash,1,9.50,true
-WEB-50115,sofia.diaz@example.org,30/09/2024,Signed flash print,1,35.00,false
-WEB-50116,maria.nunez@example.com,31/10/2024,Gift card 100,1,100.00,true
-WEB-50117,jrubio71@example.com,15/06/2024,Signed flash print,1,35.00,true
-WEB-50118,JAVIER_JIMENEZ@EXAMPLE.NET,08/12/2025,Aftercare balm 50ml,1,14.00,true
-WEB-50119,ocortes95@example.net,16/10/2023,Gift card 100,1,100.00,true
-WEB-50120,  iserrano98@example.com,04/02/2026,Fragrance-free wash,1,9.50,false
-WEB-50121,ruben.suarez16@example.com,25/05/2025,Aftercare balm 50ml,1,14.00,true
-WEB-50122,DAVID.CASTILLO15@EXAMPLE.COM,30/04/2026,Gift card 50,1,50.00,false
-WEB-50123,MARTA_DELGADO@EXAMPLE.COM,11/11/2025,Gift card 50,1,50.00,
-WEB-50124,Ocortes95@example.net ,23/02/2025,Gift card 50,1,50.00,true
-WEB-50125,sofia.ortega@example.net,13/07/2026,Fragrance-free wash,1,9.50,false
-WEB-50126,nerea.ortega@example.org,19/11/2024,Gift card 50,1,50.00,true
-WEB-50127,LEO_RODRIGUEZ@EXAMPLE.ORG,28/04/2023,Aftercare balm 100ml,1,22.00,false
-WEB-50128,aramos82@example.org,03/09/2026,Studio tote bag,1,18.00,
-WEB-50129,  andrea.alvarez@example.net,30/12/2024,SPF50 tattoo stick,1,16.00,
-WEB-50130,RAMON.SANZ@EXAMPLE.COM,06/06/2026,Aftercare balm 100ml,1,22.00,
-WEB-50131,andrea.lozano45@example.net,08/10/2023,Signed flash print,1,35.00,true
-WEB-50132,adrian.dominguez7@example.com,09/12/2025,SPF50 tattoo stick,1,16.00,true
-WEB-50133,lgonzalez86@example.net,22/04/2024,Studio tote bag,1,18.00,true
-WEB-50134,NEREA.ORTEGA@EXAMPLE.ORG,11/04/2025,Aftercare balm 100ml,1,22.00,true
-WEB-50135,carmen.navarro@example.com,03/12/2025,Aftercare balm 100ml,1,22.00,true
-WEB-50136,  mateo_perez@example.net,31/08/2023,Aftercare balm 100ml,1,22.00,
-WEB-50137,valeria.gonzalez@example.net,27/05/2024,Fragrance-free wash,1,9.50,true
-WEB-50138,LGONZALEZ86@EXAMPLE.NET,26/11/2024,Gift card 50,1,50.00,true
-WEB-50139,  idominguez98@example.net,18/04/2023,Fragrance-free wash,1,9.50,false
-WEB-50140,nerea.nunez45@example.org,01/12/2026,Fragrance-free wash,1,9.50,false
-WEB-50141,Arodriguez97@example.net ,29/12/2023,Gift card 100,1,100.00,true
-WEB-50142,AINHOA_RAMIREZ@EXAMPLE.COM,30/07/2023,Aftercare balm 100ml,1,22.00,false
-WEB-50143,SOFIA_MEDINA@EXAMPLE.NET,05/03/2023,Aftercare balm 100ml,1,22.00,false
-WEB-50144,Alba.castro28@example.com ,31/03/2025,Fragrance-free wash,1,9.50,true
-WEB-50145,  arodriguez97@example.net,14/05/2023,Aftercare balm 50ml,1,14.00,true
-WEB-50146,david.castillo15@example.com,09/09/2025,Fragrance-free wash,1,9.50,false
-WEB-50028,ralonso501@example.net,23/06/2026,Aftercare balm 50ml,1,14.00,
-WEB-50079,VALERIA_FERNANDEZ@EXAMPLE.ORG,26/12/2024,Signed flash print,1,35.00,true
-WEB-50107,IRENE.TORRES@EXAMPLE.ORG,30/07/2025,Aftercare balm 100ml,1,22.00,false
-WEB-50103,ainhoa_ramirez@example.com,29/11/2025,Gift card 100,1,100.00,
+WEB-50001,oscar.santos57@example.com,26/07/2024,Signed flash print,1,35.00,true
+WEB-50002,  rcortes74@example.com,27/07/2026,Aftercare balm 100ml,1,22.00,true
+WEB-50003,Begona_gonzalez@example.net ,13/04/2024,Studio tote bag,1,18.00,false
+WEB-50004,asanchez85@example.net,19/12/2024,Fragrance-free wash,1,9.50,true
+WEB-50005,familia.gomez25@example.org,24/09/2024,Gift card 100,1,100.00,false
+WEB-50006,rocio.hernandez@example.net,10/10/2026,Studio tote bag,1,18.00,true
+WEB-50007,ruben.diaz96@example.com,11/03/2026,Aftercare balm 100ml,1,22.00,true
+WEB-50008,NEREA.ORTEGA@EXAMPLE.ORG,26/12/2024,Gift card 50,1,50.00,true
+WEB-50009,Familia.lozano20@example.net ,17/06/2024,Aftercare balm 50ml,1,14.00,true
+WEB-50010,DANIEL.ORTIZ@EXAMPLE.COM,19/03/2025,Gift card 100,1,100.00,false
+WEB-50011,tomas_sanchez@example.com,16/10/2023,Gift card 100,1,100.00,true
+WEB-50012,tomas.nunez64@example.net,26/08/2026,Signed flash print,1,35.00,false
+WEB-50013,ana.ortiz@example.org,08/08/2024,Aftercare balm 50ml,1,14.00,
+WEB-50014,lblanco88@example.net,25/05/2025,Aftercare balm 50ml,1,14.00,false
+WEB-50015,LUCIA_MARTIN@EXAMPLE.COM,30/04/2026,Gift card 50,1,50.00,true
+WEB-50016,GONZALO.NUNEZ25@EXAMPLE.NET,11/11/2025,Gift card 50,1,50.00,
+WEB-50017,Leo.alvarez@example.org ,23/02/2025,Gift card 50,1,50.00,true
+WEB-50018,martin_martinez@example.com,28/09/2024,Gift card 50,1,50.00,true
+WEB-50019,mateo_garrido@example.org,04/11/2024,Gift card 50,1,50.00,true
+WEB-50020,brodriguez95@example.net,04/10/2026,SPF50 tattoo stick,1,16.00,false
+WEB-50021,IRENE_VAZQUEZ@EXAMPLE.COM,21/02/2025,Aftercare balm 50ml,1,14.00,true
+WEB-50022,andres_garrido@example.net,07/08/2023,Studio tote bag,1,18.00,false
+WEB-50023,Ivan.garcia@example.org ,24/08/2024,Gift card 100,1,100.00,true
+WEB-50024,  mmolina96@example.com,02/08/2023,Studio tote bag,1,18.00,false
+WEB-50025,hugo.serrano@example.org,03/11/2024,SPF50 tattoo stick,1,16.00,false
+WEB-50026,pablo.dominguez@example.com,06/04/2024,SPF50 tattoo stick,1,16.00,true
+WEB-50027,andrea.alvarez@example.net,26/11/2024,Studio tote bag,1,18.00,false
+WEB-50028,ana_nunez@example.org,20/10/2026,Aftercare balm 50ml,1,14.00,true
+WEB-50029,CLAUDIA_DELGADO@EXAMPLE.NET,19/03/2024,SPF50 tattoo stick,1,16.00,true
+WEB-50030,andrea.ruiz@example.net,21/03/2025,Studio tote bag,1,18.00,true
+WEB-50031,mateo.diaz@example.org,27/09/2025,Studio tote bag,1,18.00,true
+WEB-50032,martin_alonso@example.com,07/10/2024,Aftercare balm 100ml,1,22.00,false
+WEB-50033,IGARCIA90@EXAMPLE.NET,21/04/2024,SPF50 tattoo stick,1,16.00,true
+WEB-50034,rocio_cortes@example.org,29/07/2026,Aftercare balm 100ml,1,22.00,true
+WEB-50035,ines_moreno@example.net,01/12/2026,Fragrance-free wash,1,9.50,true
+WEB-50036,csanchez91@example.org,30/04/2026,Aftercare balm 50ml,1,14.00,true
+WEB-50037,JIMENA.BLANCO@EXAMPLE.ORG,05/09/2023,Aftercare balm 100ml,1,22.00,true
+WEB-50038,claudia.perez@example.net,06/06/2023,Gift card 50,1,50.00,true
+WEB-50039,Ines.lozano@example.org ,29/04/2024,Aftercare balm 50ml,1,14.00,true
+WEB-50040,paula.blanco15@example.net,26/04/2023,Studio tote bag,1,18.00,true
+WEB-50041,  lromero82@example.net,14/05/2023,Aftercare balm 50ml,1,14.00,true
+WEB-50042,irubio78@example.com,09/09/2025,Fragrance-free wash,1,9.50,true
+WEB-50043,ddominguez82@example.org,18/08/2024,Gift card 50,1,50.00,false
+WEB-50044,Lucia.prieto@example.org ,02/08/2026,Gift card 50,1,50.00,true
+WEB-50045,  julia.martinez37@example.com,04/05/2026,Fragrance-free wash,1,9.50,true
+WEB-50046,  icortes92@example.com,01/09/2026,Fragrance-free wash,1,9.50,false
+WEB-50047,RUBEN.SUAREZ16@EXAMPLE.COM,13/05/2024,Aftercare balm 50ml,1,14.00,true
+WEB-50048,andrea.fernandez81@example.net,19/12/2024,Gift card 50,1,50.00,false
+WEB-50049,  aguerrero98@example.com,18/04/2025,SPF50 tattoo stick,1,16.00,true
+WEB-50050,laura.munoz@example.com,23/09/2026,Aftercare balm 50ml,1,14.00,false
+WEB-50051,ASUAREZ89@EXAMPLE.COM,13/12/2024,Aftercare balm 50ml,1,14.00,true
+WEB-50052,martina.perez56@example.org,15/05/2026,Aftercare balm 50ml,1,14.00,true
+WEB-50053,  andres.fernandez@example.net,13/01/2023,Gift card 100,1,100.00,false
+WEB-50054,Scastro71@example.net ,22/05/2024,Studio tote bag,1,18.00,false
+WEB-50055,CLAUDIA.PEREZ@EXAMPLE.COM,10/09/2025,SPF50 tattoo stick,1,16.00,true
+WEB-50056,hugo_gutierrez@example.net,30/04/2026,Aftercare balm 50ml,1,14.00,true
+WEB-50057,Diego.medina@example.net ,24/03/2026,SPF50 tattoo stick,1,16.00,false
+WEB-50058,noa.gonzalez@example.net,05/09/2023,Signed flash print,1,35.00,false
+WEB-50059,PAULA.SANCHEZ36@EXAMPLE.ORG,24/11/2025,Gift card 50,1,50.00,false
+WEB-50060,MDIAZ80@EXAMPLE.ORG,07/09/2023,Aftercare balm 100ml,1,22.00,true
+WEB-50061,javier_jimenez@example.net,22/09/2026,Aftercare balm 100ml,1,22.00,true
+WEB-50062,Javier_jimenez@example.net ,21/03/2023,Signed flash print,1,35.00,
+WEB-50063,iker_marin@example.com,17/08/2025,Signed flash print,1,35.00,true
+WEB-50064,acano95@example.com,10/11/2026,Aftercare balm 100ml,1,22.00,true
+WEB-50065,iortiz72@example.net,19/05/2026,Aftercare balm 50ml,1,14.00,
+WEB-50066,OCORTES95@EXAMPLE.NET,25/05/2026,SPF50 tattoo stick,1,16.00,true
+WEB-50067,David.castillo15@example.com ,11/05/2023,Gift card 50,1,50.00,false
+WEB-50068,HUGO.CASTILLO46@EXAMPLE.ORG,25/12/2025,Signed flash print,1,35.00,false
+WEB-50069,andrea.lozano45@example.net,09/06/2026,Gift card 100,1,100.00,true
+WEB-50070,Sergio.cano49@example.org ,19/01/2026,Aftercare balm 50ml,1,14.00,
+WEB-50071,Nerea.nunez45@example.org ,22/09/2026,Gift card 50,1,50.00,false
+WEB-50072,irene_sanz@example.org,12/03/2023,Gift card 50,1,50.00,false
+WEB-50073,leo_gonzalez@example.net,10/02/2025,Fragrance-free wash,1,9.50,true
+WEB-50074,leo_gonzalez@example.net,01/09/2023,Fragrance-free wash,1,9.50,true
+WEB-50075,Valeria_fernandez@example.org ,06/03/2025,Studio tote bag,1,18.00,true
+WEB-50076,RAMON_MARTINEZ@EXAMPLE.COM,03/12/2025,SPF50 tattoo stick,1,16.00,true
+WEB-50077,Agonzalez83@example.org ,12/04/2026,Studio tote bag,1,18.00,true
+WEB-50078,LEO_RODRIGUEZ@EXAMPLE.ORG,30/11/2024,Gift card 100,1,100.00,false
+WEB-50079,gonzalo.lozano96@example.net,08/09/2026,SPF50 tattoo stick,1,16.00,true
+WEB-50080,AINHOA.GIL@EXAMPLE.NET,25/04/2025,Gift card 100,1,100.00,false
+WEB-50081,ramon.sanz@example.com,13/03/2024,Signed flash print,1,35.00,false
+WEB-50082,ramon.sanz@example.com,26/04/2024,SPF50 tattoo stick,1,16.00,false
+WEB-50083,Raul_ramos@example.com ,24/08/2024,Gift card 100,1,100.00,
+WEB-50084,  alba.castro28@example.com,10/02/2023,Studio tote bag,1,18.00,true
+WEB-50085,Valeria.gonzalez@example.net ,17/02/2024,Gift card 100,1,100.00,true
+WEB-50086,valeria.gonzalez@example.net,13/07/2023,Studio tote bag,1,18.00,true
+WEB-50087,aprieto83@example.com,05/04/2025,Gift card 50,1,50.00,true
+WEB-50088,aprieto83@example.com,16/08/2024,Gift card 100,1,100.00,true
+WEB-50089,aramos82@example.org,15/02/2025,Aftercare balm 100ml,1,22.00,true
+WEB-50090,  ines.gonzalez30@example.com,14/12/2023,Gift card 50,1,50.00,false
+WEB-50091,  raul_ramirez@example.net,21/09/2026,SPF50 tattoo stick,1,16.00,true
+WEB-50092,JULIA_GARCIA@EXAMPLE.COM,08/07/2025,Gift card 100,1,100.00,true
+WEB-50093,JULIA_GARCIA@EXAMPLE.COM,18/11/2025,Gift card 100,1,100.00,true
+WEB-50094,Ruben_ortega@example.net ,22/11/2025,Aftercare balm 50ml,1,14.00,true
+WEB-50095,Ruben_ortega@example.net ,12/07/2025,Studio tote bag,1,18.00,true
+WEB-50096,galonso81@example.net,18/06/2026,Gift card 50,1,50.00,false
+WEB-50097,galonso81@example.net,13/10/2026,Gift card 100,1,100.00,false
+WEB-50098,ainhoa_ramirez@example.com,02/11/2025,Aftercare balm 100ml,1,22.00,false
+WEB-50099,  marta_delgado@example.com,29/01/2023,Gift card 100,1,100.00,
+WEB-50100,IRENE.ALONSO@EXAMPLE.NET,15/04/2024,Gift card 50,1,50.00,false
+WEB-50101,marcos.ruiz@example.net,23/01/2024,Aftercare balm 50ml,1,14.00,true
+WEB-50102,irene.torres@example.org,26/10/2026,Gift card 100,1,100.00,false
+WEB-50103,Irene.torres@example.org ,01/07/2023,SPF50 tattoo stick,1,16.00,
+WEB-50104,Paula.rodriguez@example.org ,06/05/2023,Aftercare balm 100ml,1,22.00,true
+WEB-50105,MMUNOZ95@EXAMPLE.NET,20/07/2025,Aftercare balm 100ml,1,22.00,true
+WEB-50106,MGONZALEZ88@EXAMPLE.NET,20/02/2026,Gift card 50,1,50.00,true
+WEB-50107,nmorales95@example.net,23/08/2025,SPF50 tattoo stick,1,16.00,true
+WEB-50108,nmorales95@example.net,01/01/2025,Aftercare balm 50ml,1,14.00,true
+WEB-50109,inavarro98@example.org,05/04/2023,Fragrance-free wash,1,9.50,true
+WEB-50110,claudia.navarro7@example.net,19/07/2025,Signed flash print,1,35.00,true
+WEB-50111,sofia.diaz@example.org,17/11/2025,Signed flash print,1,35.00,false
+WEB-50112,Maria.nunez@example.com ,14/10/2023,Aftercare balm 50ml,1,14.00,true
+WEB-50113,Jrubio71@example.com ,22/03/2025,Gift card 100,1,100.00,true
+WEB-50114,Daniel.ortiz@example.com ,12/12/2025,Gift card 50,1,50.00,
+WEB-50115,paula.blanco15@example.net,31/05/2023,Fragrance-free wash,1,9.50,true
+WEB-50116,BRODRIGUEZ95@EXAMPLE.NET,21/03/2025,Aftercare balm 100ml,1,22.00,false
+WEB-50117,martin_alonso@example.com,24/12/2024,Gift card 50,1,50.00,false
+WEB-50118,Ramon_martinez@example.com ,20/08/2026,Signed flash print,1,35.00,true
+WEB-50119,leo_rodriguez@example.org,25/01/2023,Signed flash print,1,35.00,false
+WEB-50120,MARTA_DELGADO@EXAMPLE.COM,17/01/2023,Fragrance-free wash,1,9.50,true
+WEB-50121,Daniel.ortiz@example.com ,14/04/2023,Signed flash print,1,35.00,false
+WEB-50122,Ocortes95@example.net ,30/01/2025,SPF50 tattoo stick,1,16.00,true
+WEB-50123,RAUL_RAMOS@EXAMPLE.COM,16/01/2024,Aftercare balm 50ml,1,14.00,true
+WEB-50124,nerea.ortega@example.org,13/05/2025,Studio tote bag,1,18.00,true
+WEB-50125,pablo.dominguez@example.com,21/04/2024,Aftercare balm 50ml,1,14.00,true
+WEB-50126,  irene.alonso@example.net,18/01/2026,Fragrance-free wash,1,9.50,
+WEB-50127,rcortes74@example.com,30/10/2023,Fragrance-free wash,1,9.50,true
+WEB-50128,MMUNOZ95@EXAMPLE.NET,09/03/2023,Fragrance-free wash,1,9.50,true
+WEB-50129,ruben.suarez16@example.com,12/06/2026,Gift card 100,1,100.00,true
+WEB-50130,  iortiz72@example.net,07/12/2025,SPF50 tattoo stick,1,16.00,
+WEB-50131,Icortes92@example.com ,26/01/2024,Gift card 100,1,100.00,false
+WEB-50132,david.castillo15@example.com,09/07/2026,Signed flash print,1,35.00,false
+WEB-50133,LEO.ALVAREZ@EXAMPLE.ORG,09/10/2024,Aftercare balm 100ml,1,22.00,true
+WEB-50134,martin_martinez@example.com,16/08/2023,SPF50 tattoo stick,1,16.00,true
+WEB-50135,  martin_alonso@example.com,30/03/2024,Aftercare balm 50ml,1,14.00,false
+WEB-50136,laura.munoz@example.com,03/06/2024,Aftercare balm 50ml,1,14.00,
+WEB-50137,mgonzalez88@example.net,12/01/2024,Studio tote bag,1,18.00,
+WEB-50138,andres_garrido@example.net,30/06/2025,Gift card 50,1,50.00,false
+WEB-50139,SERGIO.CANO49@EXAMPLE.ORG,22/01/2024,Gift card 100,1,100.00,true
+WEB-50140,Ana.ortiz@example.org ,16/09/2025,Gift card 100,1,100.00,false
+WEB-50141,JULIA.MARTINEZ37@EXAMPLE.COM,16/12/2024,Fragrance-free wash,1,9.50,true
+WEB-50142,Ines.gonzalez30@example.com ,20/07/2026,SPF50 tattoo stick,1,16.00,false
+WEB-50143,aprieto83@example.com,08/07/2026,Aftercare balm 50ml,1,14.00,
+WEB-50144,  ana.ortiz@example.org,30/11/2026,Aftercare balm 100ml,1,22.00,false
+WEB-50145,Oscar.santos57@example.com ,19/04/2026,Aftercare balm 50ml,1,14.00,true
+WEB-50146,andrea.fernandez81@example.net,18/05/2026,Aftercare balm 50ml,1,14.00,
+WEB-50081,ramon.sanz@example.com,13/03/2024,Signed flash print,1,35.00,false
+WEB-50037,JIMENA.BLANCO@EXAMPLE.ORG,05/09/2023,Aftercare balm 100ml,1,22.00,true
+WEB-50119,leo_rodriguez@example.org,25/01/2023,Signed flash print,1,35.00,false
+WEB-50144,  ana.ortiz@example.org,30/11/2026,Aftercare balm 100ml,1,22.00,false
