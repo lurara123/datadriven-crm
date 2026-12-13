@@ -1,6 +1,6 @@
 # Aguja Negra · DataDriven CRM
 
-**Live CRM:** _paste your vercel.app link here_ · **Author:** Lucía Rodriguez · All data is invented.
+**Live CRM:** https://datadriven-crm.vercel.app · **Author:** Lucía Rodriguez · All data is invented.
 
 ## The business and its problem
 

@@ -9,14 +9,18 @@ export default async function Home() {
     <section>
       <h1>Aguja Negra · one customer, one record</h1>
       <p className="lead">
-        Aguja Negra is an invented tattoo studio in Madrid with four resident artists. Its customers come back:
-        a first small piece, a bigger one a year later, a touch-up, a flash-day walk-in. But each visit lands in a
-        different place. The booking app knows them by email and phone, the online aftercare shop only by email,
-        and the paper flash-day sheets only by a name and a mobile number. Today the studio cannot tell whether the
-        person who bought aftercare balm online is the same person who got a moth at the October flash day. It cannot
-        tell who is due a touch-up, or how many of its &ldquo;customers&rdquo; it is legally allowed to email. It counts the same
-        person two or three times and remembers none of them. This CRM gives every person one ID, minted here, and
-        hangs everything they did, from every source, off that ID.
+        A tattoo shop needs a CRM (Customer Relationship Management) system to manage client information,
+        appointments, and customer enquiries efficiently. It helps the shop keep track of clients&rsquo; tattoo
+        preferences, previous sessions, deposits, and upcoming bookings, ensuring a more personalised experience.
+        A CRM also improves communication, saves time on administrative tasks, and helps build long-term
+        relationships with customers, ultimately increasing customer satisfaction and business growth.
+      </p>
+      <p className="lead">
+        <strong>What Aguja Negra cannot do today.</strong> Each visit lands in a different place: the booking app
+        knows people by email and phone, the online aftercare shop only by email, and the paper flash-day sheets
+        only by a name and a mobile. So the studio counts the same person two or three times, cannot tell who is due
+        a touch-up, and cannot say how many of its &ldquo;customers&rdquo; it is legally allowed to email. This CRM
+        gives every person one ID, minted here, and hangs everything they did, from every source, off that ID.
       </p>
 
       <div className="grid grid-4" style={{ marginTop: 20 }}>
