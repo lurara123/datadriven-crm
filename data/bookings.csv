@@ -1,0 +1,401 @@
+booking_id,client_name,email,phone,artist,service,style,body_area,piece_ref,booked_at,status,deposit_eur,price_eur,marketing_opt_in
+BK10337,Begoña Santos,BEGONA.CASTILLO@EXAMPLE.NET,0034694478955,Bastian,consultation,blackwork,ribs,,2023-01-11 12:00,completed,30.00,0.00,no
+BK10363,Andrés Navarro,Anavarro82@example.org ,(643) 685 706,Bastian,consultation,lettering,wrist,,2023-01-17 12:00,completed,30.00,0.00,no
+BK10359,Irene  Álvarez,irene_alvarez@example.com,675 976 475,Vera,consultation,fine line,calf,,2023-01-30 17:30,completed,30.00,0.00,yes
+BK10365,ADRIÁN CORTÉS,adrian.cortes@example.org,623125147,Bastian,consultation,blackwork,ankle,,2023-02-11 12:30,completed,50.00,0.00,no
+BK10228,Martín Martínez,martin_martinez@example.com,(744) 663 851,Lola,consultation,neo-traditional,upper arm,,2023-02-21 19:30,completed,50.00,0.00,yes
+BK10338,Begoña Santos,begona.castillo@example.net,(694) 478 955,Lola,session,blackwork,shoulder,PC-4350,2023-02-24 12:00,completed,50.00,180.00,no
+BK10376,Ana Ortega,ana.ortega86@example.org,774 704 594,Lola,consultation,realism,calf,,2023-03-02 16:30,no_show,50.00,0.00,no
+BK10013,Leo Iglesias,Liglesias97@example.com ,+34 622 31 99 67,Vera,session,botanical,ankle,PC-5222,2023-03-03 11:30,completed,50.00,600.00,yes
+BK10364,Pablo Iglesias,Pablo_iglesias@example.net ,742-198-827,Lola,consultation,neo-traditional,forearm,,2023-03-10 19:30,no_show,50.00,0.00,no
+BK10372,Íker González,iker.gonzalez@example.org,(796) 045 636,Kenji,consultation,neo-traditional,ribs,,2023-03-23 10:30,completed,50.00,0.00,yes
+BK10351,Lucas  Romero,lucas_romero@example.org,672-756-906,Vera,consultation,neo-traditional,calf,,2023-03-26 19:00,completed,50.00,0.00,no
+BK10278,Íker Fernández,ifernandez70@example.com,662 180 158,Vera,session,fine line,upper arm,PC-6822,2023-03-30 11:00,completed,50.00,600.00,yes
+BK10015,LEO IGLESIAS,LIGLESIAS97@EXAMPLE.COM,(622) 319 967,Vera,session,botanical,ankle,PC-5222,2023-04-05 11:30,completed,30.00,150.00,
+BK10391,Sara Lozano,familia.lozano20@example.net,+34 720 22 33 08,Lola,session,fine line,shoulder,,2023-04-13 11:00,completed,30.00,220.00,yes
+BK10014,Leo Iglesias,Liglesias97@example.com ,0034622319967,Vera,touch_up,botanical,upper arm,PC-5222,2023-04-13 11:30,completed,0.00,0.00,yes
+BK10240,Aitana Díaz,,747-182-248,Kenji,consultation,neo-traditional,calf,,2023-04-24 13:00,completed,50.00,0.00,
+BK10104,ALBA RAMOS,alba.ramos@example.net,(652) 404 026,Lola,session,botanical,ribs,PC-7836,2023-04-24 16:30,completed,30.00,90.00,yes
+BK10020,Lucía González,Lgonzalez86@example.net ,0034653454931,Vera,session,lettering,back,PC-8254,2023-05-01 12:30,completed,50.00,220.00,
+BK10375,Jimena Domínguez,jdominguez77@example.org,+34 632 78 86 31,Vera,consultation,fine line,shoulder,,2023-05-03 10:30,completed,30.00,0.00,yes
+BK10016,Leo Iglesias,liglesias97@example.com,+34 622 31 99 67,Vera,session,botanical,ribs,PC-5222,2023-05-04 11:30,completed,50.00,180.00,yes
+BK10163,Lucía Romero,lromero82@example.net,758-064-134,Bastian,consultation,neo-traditional,ribs,,2023-05-16 13:00,completed,30.00,0.00,yes
+BK10383,Jorge Hernández,JORGE.HERNANDEZ@EXAMPLE.COM,+34 729 84 45 71,Bastian,session,fine line,ribs,,2023-05-16 19:00,completed,50.00,220.00,yes
+BK10021,Lucía González,Lgonzalez86@example.net ,653454931,Vera,session,lettering,calf,PC-8254,2023-05-17 12:30,completed,50.00,600.00,yes
+BK10331,SERGIO VAZQUEZ,SERGIO.VAZQUEZ70@EXAMPLE.ORG,608-596-105,Lola,session,blackwork,wrist,PC-1990,2023-05-22 12:00,cancelled,30.00,350.00,yes
+BK10096,Claudia Pérez,claudia.perez@example.com,(764) 721 306,Bastian,session,fine line,calf,PC-7823,2023-05-22 19:00,completed,50.00,120.00,
+BK10381,ADRIÁN FERNÁNDEZ,Adrian.fernandez10@example.com ,602 704 114,Bastian,session,fine line,ankle,,2023-06-03 17:00,completed,50.00,220.00,yes
+BK10275,Óscar López,oscar_lopez@example.com,666 229 987,Kenji,session,neo-traditional,shoulder,PC-5815,2023-06-06 16:00,completed,50.00,150.00,yes
+BK10017,LEO IGLESIAS,sin email,622 319 967,Kenji,touch_up,botanical,forearm,PC-5222,2023-06-11 11:30,completed,0.00,0.00,yes
+BK10105,Alba Ramos,  aramos208@example.org,652404026,Lola,touch_up,botanical,ankle,PC-7836,2023-06-13 16:30,completed,0.00,0.00,yes
+BK10229,Martín Martínez,Martin_martinez@example.com ,0034744663851,Lola,session,neo-traditional,wrist,PC-9952,2023-06-21 19:30,completed,50.00,600.00,yes
+BK10129,Lucas Jiménez,LUCAS.JIMENEZ64@EXAMPLE.COM,0034724639076,Kenji,session,botanical,wrist,PC-7929,2023-06-25 16:30,completed,30.00,350.00,yes
+BK10010,Julia Martínez,Julia.martinez37@example.com ,651 911 769,Vera,consultation,realism,wrist,,2023-07-01 13:00,completed,50.00,0.00,yes
+BK10010,Julia Martínez,Julia.martinez37@example.com ,651 911 769,Vera,consultation,realism,wrist,,2023-07-01 13:00,completed,50.00,0.00,yes
+BK10353,Íker Ortega,IORTEGA91@EXAMPLE.ORG,716208896,Vera,consultation,fine line,shoulder,,2023-07-01 19:00,completed,30.00,0.00,yes
+BK10097,Claudia Pérez,CLAUDIA.PEREZ@EXAMPLE.COM,0034764721306,Bastian,touch_up,fine line,upper arm,PC-7823,2023-07-04 19:00,completed,0.00,0.00,yes
+BK10387,Rocío Gutiérrez,Rgutierrez74@example.net ,694-638-487,Vera,session,blackwork,calf,,2023-07-06 18:00,completed,30.00,90.00,yes
+BK10054,Mateo Díaz,Mateo.diaz@example.org ,+34 681 50 15 44,Lola,session,neo-traditional,calf,PC-7163,2023-07-17 12:00,completed,50.00,450.00,yes
+BK10164,Lucía Romero,lromero82@example.net,758064134,Bastian,session,neo-traditional,calf,PC-9875,2023-07-21 13:00,completed,50.00,120.00,yes
+BK10227,Claudia Gutierrez,Claudia.gutierrez@example.net ,+34 617 86 32 19,Bastian,session,blackwork,calf,PC-7611,2023-07-24 11:30,completed,50.00,220.00,
+BK10224,Hugo Garrido,,730 449 497,Bastian,consultation,blackwork,upper arm,,2023-07-28 11:00,completed,30.00,0.00,yes
+BK10315,Sara Garrido,sgarrido80@example.com,743 933 474,Kenji,consultation,realism,forearm,,2023-08-07 16:30,completed,30.00,0.00,yes
+BK10230,MARTIN MARTINEZ,martin_martinez@example.com,744 663 851,Lola,touch_up,neo-traditional,shoulder,PC-9952,2023-08-07 19:30,completed,0.00,0.00,yes
+BK10212,Aitana Garrido,aitana.garrido69@example.org,+34 766 48 25 36,Lola,consultation,realism,calf,,2023-08-12 17:00,completed,30.00,0.00,yes
+BK10380,Mateo Díaz,Mdiaz442@example.com ,681-501-544,Bastian,session,neo-traditional,wrist,,2023-08-16 12:00,completed,30.00,350.00,yes
+BK10377,BEGONA SANZ,Begona.sanz@example.com ,610 517 704,Kenji,consultation,fine line,wrist,,2023-08-16 13:30,completed,30.00,0.00,no
+BK10225,Hugo Garrido,hgarrido87@example.org,+34 730 44 94 97,Bastian,session,blackwork,upper arm,PC-2089,2023-08-27 11:00,completed,30.00,120.00,yes
+BK10316,Sara Garrido,,(743) 933 474,Kenji,session,realism,shoulder,PC-4493,2023-08-28 16:30,completed,50.00,350.00,yes
+BK10213,Aitana  Garrido,aitana.garrido69@example.org,766-482-536,Lola,session,realism,back,PC-1065,2023-08-28 17:00,completed,30.00,220.00,yes
+BK10369,Marcos Núñez,  marcos.nunez@example.net,689 884 229,Kenji,consultation,realism,calf,,2023-09-01 13:30,no_show,30.00,0.00,no
+BK10018,ÁLVARO GUERRERO,aguerrero98@example.com,763 150 805,Kenji,consultation,blackwork,ankle,,2023-09-02 12:30,completed,50.00,0.00,yes
+BK10241,Aitana Díaz,AITANA.DIAZ90@EXAMPLE.NET,747 182 248,Kenji,session,neo-traditional,upper arm,PC-2237,2023-09-03 13:00,completed,50.00,220.00,yes
+BK10176,Paula Domínguez,pdominguez76@example.net,680-339-677,Vera,consultation,realism,ankle,,2023-09-03 16:00,completed,30.00,0.00,
+BK10176,Paula Domínguez,pdominguez76@example.net,680-339-677,Vera,consultation,realism,ankle,,2023-09-03 16:00,completed,30.00,0.00,
+BK10234,Valeria Navarro,,742 307 498,Kenji,session,botanical,upper arm,PC-5845,2023-09-07 18:00,completed,30.00,90.00,yes
+BK10118,MARÍA MORALES,Maria_morales@example.org ,721 592 240,Kenji,consultation,botanical,back,,2023-09-08 10:00,completed,50.00,0.00,yes
+BK10321,Laura Lozano,Familia.lozano20@example.net ,660168554,Bastian,consultation,neo-traditional,upper arm,,2023-09-11 18:30,completed,50.00,0.00,yes
+BK10272,Pablo Iglesias,,787-474-333,Vera,consultation,lettering,forearm,,2023-09-20 13:30,completed,30.00,0.00,yes
+BK10008,Hugo Martínez,HUGO.MARTINEZ@EXAMPLE.ORG,628 604 769,Lola,session,lettering,ankle,PC-3573,2023-09-26 12:30,completed,30.00,220.00,no
+BK10098,JORGE LOZANO,Jorge_lozano@example.net ,0034736842542,Bastian,session,botanical,back,PC-4051,2023-09-27 12:00,completed,50.00,280.00,no
+BK10370,Laura Martínez,LAURA_MARTINEZ@EXAMPLE.NET,7852303,Bastian,consultation,realism,upper arm,,2023-09-30 11:30,completed,30.00,0.00,yes
+BK10293,Julia Garrido,  jgarrido85@example.org,790 750 066,Vera,consultation,lettering,calf,,2023-10-01 10:00,completed,30.00,0.00,
+BK10317,Sara Garrido,Sgarrido80@example.com ,743933474,Kenji,session,realism,wrist,PC-4493,2023-10-02 16:30,completed,30.00,120.00,yes
+BK10019,Álvaro Guerrero,,+34 763 15 08 05,Vera,session,blackwork,back,PC-2807,2023-10-03 12:30,completed,30.00,120.00,
+BK10019,Álvaro Guerrero,,+34 763 15 08 05,Vera,session,blackwork,back,PC-2807,2023-10-03 12:30,completed,30.00,120.00,
+BK10043,RUBEN PRIETO,rprieto71@example.net,620 357 337,Vera,consultation,fine line,calf,,2023-10-07 17:30,completed,50.00,0.00,yes
+BK10199,Jorge Castro,JORGE.CASTRO59@EXAMPLE.ORG,732 122 072,Lola,consultation,realism,forearm,,2023-10-14 10:30,completed,50.00,0.00,yes
+BK10214,Aitana Garrido,  aitana.garrido69@example.org,766-482-536,Lola,touch_up,realism,shoulder,PC-1065,2023-10-21 17:00,completed,0.00,0.00,yes
+BK10318,Sara Garrido,sgarrido80@example.com,+34 743 93 34 74,Kenji,session,realism,wrist,PC-4493,2023-10-27 16:30,completed,50.00,600.00,yes
+BK10273,Pablo Iglesias,pablo.iglesias20@example.com,787474333,Vera,session,lettering,ankle,PC-8788,2023-11-01 13:30,no_show,30.00,600.00,yes
+BK10384,Mateo Pérez,mateo_perez@example.net,681054487,Bastian,session,botanical,forearm,,2023-11-03 17:30,completed,30.00,600.00,yes
+BK10158,Mateo Sanz,Mateo_sanz@example.org ,0034742133082,Kenji,session,fine line,shoulder,PC-3561,2023-11-11 12:00,completed,30.00,90.00,no
+BK10130,Lucas Jiménez,LUCAS.JIMENEZ64@EXAMPLE.COM,724 639 076,Kenji,session,botanical,ankle,PC-7929,2023-11-15 16:30,completed,50.00,350.00,yes
+BK10300,Claudia Pérez,claudia.perez@example.net,0034738407983,Kenji,consultation,lettering,shoulder,,2023-11-17 13:30,completed,50.00,0.00,yes
+BK10231,Martín Martínez,martin_martinez@example.com,744 663 851,Bastian,session,neo-traditional,wrist,PC-9952,2023-11-20 19:30,completed,50.00,180.00,yes
+BK10245,Daniel Prieto,  dprieto72@example.com,700322407,Vera,session,botanical,calf,PC-8459,2023-11-21 10:30,completed,30.00,220.00,yes
+BK10177,Paula Domínguez,pdominguez76@example.net,+34 680 33 96 77,Kenji,session,realism,ankle,PC-2554,2023-11-21 16:00,completed,30.00,180.00,
+BK10011,Julia Martínez,  julia.martinez37@example.com,651 911 769,Vera,session,realism,ribs,PC-6316,2023-11-24 13:00,completed,30.00,150.00,yes
+BK10374,Nico Jiménez,Njimenez80@example.com ,+34 758 93 59 27,Lola,consultation,neo-traditional,calf,,2023-11-30 10:00,completed,50.00,0.00,no
+BK10336,Inés Gómez,familia.gomez25@example.org,0034780588908,Vera,session,lettering,back,PC-2941,2023-11-30 18:00,completed,30.00,450.00,no
+BK10131,Lucas Jiménez,LUCAS.JIMENEZ64@EXAMPLE.COM,724 639 076,Kenji,session,botanical,ribs,PC-7929,2023-12-05 16:30,completed,30.00,450.00,yes
+BK10165,LUCIA ROMERO,no-tiene,758-064-134,Bastian,session,neo-traditional,wrist,PC-9875,2023-12-07 13:00,completed,50.00,280.00,
+BK10233,Adrián Fernández,ADRIAN.FERNANDEZ10@EXAMPLE.COM,602 704 114,Bastian,session,fine line,shoulder,PC-2730,2023-12-08 10:00,completed,30.00,450.00,yes
+BK10200,Jorge Castro,Jorge.castro59@example.org ,732 122 072,Lola,session,realism,calf,PC-4349,2023-12-11 10:30,completed,50.00,90.00,
+BK10319,Sara Garrido,SGARRIDO80@EXAMPLE.COM,0034743933474,Kenji,touch_up,realism,back,PC-4493,2023-12-11 16:30,completed,0.00,0.00,yes
+BK10274,Pablo Iglesias,PABLO.IGLESIAS20@EXAMPLE.COM,787474333,Vera,session,lettering,ankle,PC-8788,2023-12-15 13:30,completed,30.00,180.00,yes
+BK10159,Mateo Sanz,,(742) 133 082,Kenji,touch_up,fine line,calf,PC-3561,2023-12-25 12:00,completed,0.00,0.00,no
+BK10126,Martín Cortés,Martin_cortes@example.org ,630-285-971,Kenji,session,blackwork,upper arm,PC-6714,2023-12-26 18:30,cancelled,30.00,220.00,
+BK10012,Julia Martínez,julia.martinez37@example.com,+34 651 91 17 69,Vera,touch_up,realism,back,PC-6316,2023-12-30 13:00,completed,0.00,0.00,yes
+BK10261,PAULA TORRES,paula.torres46@example.net,+34 619 80 45 62,Vera,session,lettering,back,PC-8788,2024-01-07 13:00,completed,50.00,350.00,
+BK10232,Martín Martínez,martin_martinez@example.com,744 663 851,Lola,touch_up,neo-traditional,ribs,PC-9952,2024-01-10 19:30,completed,0.00,0.00,yes
+BK10119,MARIA MORALES,MARIA_MORALES@EXAMPLE.ORG,721 592 240,Bastian,session,botanical,back,PC-8117,2024-01-12 10:00,completed,50.00,180.00,
+BK10058,Claudia Delgado,Claudia_delgado@example.net ,741 844 070,Bastian,session,fine line,calf,PC-3993,2024-01-21 11:00,completed,50.00,600.00,yes
+BK10132,Lucas Jiménez,lucas.jimenez64@example.com,724-639-076,Kenji,touch_up,botanical,ankle,PC-7929,2024-01-21 16:30,completed,0.00,0.00,
+BK10127,Martín Cortés,MARTIN_CORTES@EXAMPLE.ORG,630285971,Kenji,touch_up,blackwork,ribs,PC-6714,2024-01-31 18:30,completed,0.00,0.00,no
+BK10322,Laura Lozano,Familia.lozano20@example.net ,660168554,Bastian,session,neo-traditional,shoulder,PC-4843,2024-02-04 18:30,completed,50.00,280.00,yes
+BK10285,HUGO SERRANO,hugo.serrano@example.org,762-185-344,Lola,consultation,botanical,forearm,,2024-02-06 10:00,completed,30.00,0.00,no
+BK10285,HUGO SERRANO,hugo.serrano@example.org,762-185-344,Lola,consultation,botanical,forearm,,2024-02-06 10:00,completed,30.00,0.00,no
+BK10035,Carmen Sánchez,csanchez91@example.org,0034696111414,Kenji,consultation,lettering,calf,,2024-02-06 10:00,completed,50.00,0.00,yes
+BK10035,Carmen Sánchez,csanchez91@example.org,0034696111414,Kenji,consultation,lettering,calf,,2024-02-06 10:00,completed,50.00,0.00,yes
+BK10133,Lucas Jiménez,lucas.jimenez64@example.com,0034724639076,Kenji,session,botanical,forearm,PC-7929,2024-02-07 16:30,completed,30.00,150.00,yes
+BK10294,Julia Garrido,jgarrido85@example.org,790750066,Vera,session,lettering,upper arm,PC-2367,2024-02-08 10:00,completed,30.00,220.00,yes
+BK10044,Rubén Prieto,rprieto791@example.org,+34 620 35 73 37,Vera,session,fine line,forearm,PC-7640,2024-02-13 17:30,completed,30.00,280.00,
+BK10036,Carmen Sanchez,  csanchez91@example.org,+34 696 11 14 14,Lola,session,lettering,forearm,PC-9663,2024-02-21 10:00,cancelled,30.00,180.00,yes
+BK10246,Daniel Prieto,DPRIETO72@EXAMPLE.COM,700322407,Kenji,session,botanical,upper arm,PC-8459,2024-02-24 10:30,completed,50.00,150.00,yes
+BK10253,Gonzalo Prieto,gonzalo.prieto19@example.com,611221492,Kenji,consultation,neo-traditional,back,,2024-02-27 11:30,completed,30.00,0.00,yes
+BK10301,Claudia  Pérez,claudia.perez@example.net,738 407 983,Kenji,session,lettering,shoulder,PC-8096,2024-02-28 13:30,completed,30.00,280.00,yes
+BK10099,Jorge Lozano,,736 842 542,Bastian,session,botanical,forearm,PC-4051,2024-03-03 12:00,completed,50.00,600.00,no
+BK10059,Claudia Delgado,CLAUDIA_DELGADO@EXAMPLE.NET,+34 741 84 40 70,Bastian,touch_up,fine line,ribs,PC-3993,2024-03-15 11:00,completed,0.00,0.00,yes
+BK10286,Hugo Serrano,Hugo.serrano@example.org ,+34 762 18 53 44,Kenji,session,botanical,wrist,PC-5810,2024-03-18 10:00,completed,30.00,150.00,
+BK10323,LAURA LOZANO,  familia.lozano20@example.net,660 168 554,Vera,session,neo-traditional,forearm,PC-4843,2024-03-20 18:30,completed,50.00,120.00,yes
+BK10101,Jorge Lozano,JORGE_LOZANO@EXAMPLE.NET,0034736842542,Bastian,session,botanical,forearm,PC-4051,2024-03-21 12:00,completed,30.00,280.00,no
+BK10110,ANA ORTIZ,Ana.ortiz@example.org ,786408603,Kenji,consultation,lettering,calf,,2024-03-24 17:00,completed,50.00,0.00,no
+BK10367,Martina Ruiz,  martina_ruiz@example.net,+34 732 16 91 62,Lola,consultation,lettering,ribs,,2024-03-26 16:00,completed,30.00,0.00,yes
+BK10249,Aitana Suárez,ASUAREZ89@EXAMPLE.COM,774-591-361,Vera,consultation,blackwork,wrist,,2024-03-30 16:00,completed,30.00,0.00,yes
+BK10037,Carmen Sánchez,  csanchez91@example.org,0034696111414,Kenji,touch_up,lettering,shoulder,PC-9663,2024-04-01 10:00,completed,0.00,0.00,yes
+BK10202,Noa Díaz,NOA.DIAZ46@EXAMPLE.ORG,732 209 562,Bastian,session,fine line,wrist,PC-1796,2024-04-02 10:30,completed,30.00,600.00,no
+BK10128,Rubén Domínguez,RUBEN_DOMINGUEZ@EXAMPLE.NET,783 921 881,Bastian,session,botanical,calf,PC-2953,2024-04-07 13:00,completed,50.00,600.00,no
+BK10100,Jorge Lozano,jorge_lozano@example.net,736842542,Bastian,touch_up,botanical,forearm,PC-4051,2024-04-09 12:00,completed,0.00,0.00,no
+BK10120,Valeria Castro,n/a,664 097 688,Bastian,session,realism,upper arm,PC-5076,2024-04-21 18:30,completed,30.00,600.00,yes
+BK10306,Andrea Fernández,  andrea.fernandez81@example.net,728 795 063,Vera,consultation,botanical,forearm,,2024-04-26 13:30,completed,30.00,0.00,no
+BK10357,SERGIO RAMOS,SRAMOS94@EXAMPLE.NET,0034730223207,Kenji,consultation,blackwork,back,,2024-04-27 12:30,no_show,30.00,0.00,yes
+BK10203,Noa Díaz,noa.diaz46@example.org,732 209 562,Vera,session,fine line,wrist,PC-1796,2024-05-13 10:30,completed,30.00,120.00,no
+BK10287,Paula Ramírez,paula.ramirez51@example.com,0034709501923,Bastian,consultation,botanical,shoulder,,2024-05-15 12:30,completed,30.00,0.00,
+BK10326,Noa González,noa.gonzalez@example.net,681 195 081,Vera,consultation,neo-traditional,ankle,,2024-05-15 13:30,completed,30.00,0.00,
+BK10320,Iván García,ivan.garcia@example.org,616-578-808,Kenji,session,neo-traditional,ankle,PC-7248,2024-05-15 17:00,completed,30.00,600.00,yes
+BK10235,Mateo Garrido,MATEO_GARRIDO@EXAMPLE.ORG,656 439 733,Kenji,consultation,botanical,forearm,,2024-05-17 13:00,completed,50.00,0.00,yes
+BK10262,Raúl Gil,RGIL95@EXAMPLE.COM,0034743812735,Kenji,consultation,lettering,back,,2024-05-17 13:30,completed,50.00,0.00,yes
+BK10087,Marta Molina,mmolina96@example.com,703 209 137,Lola,session,neo-traditional,ribs,PC-8972,2024-05-17 13:30,completed,30.00,180.00,no
+BK10302,CLAUDIA PÉREZ,claudia.perez@example.net,738 407 983,Kenji,session,lettering,shoulder,PC-8096,2024-05-30 13:30,completed,30.00,150.00,yes
+BK10366,Elena González,egonzalez70@example.org,0034758965079,Vera,consultation,realism,calf,,2024-06-11 16:00,no_show,50.00,0.00,yes
+BK10263,Raúl Gil,rgil95@example.com,0034743812735,Kenji,session,lettering,forearm,PC-2061,2024-06-16 13:30,completed,50.00,600.00,yes
+BK10145,Ruben Suarez,ruben.suarez16@example.com,(633) 424 918,Kenji,session,fine line,ribs,PC-9843,2024-06-20 16:00,cancelled,30.00,450.00,
+BK10254,Gonzalo Prieto,gonzalo.prieto19@example.com,611 221 492,Kenji,session,neo-traditional,calf,PC-5980,2024-06-27 11:30,completed,50.00,280.00,yes
+BK10045,Lucía Martín,Lucia_martin@example.com ,0034737466868,Bastian,consultation,realism,wrist,,2024-07-03 11:00,completed,50.00,0.00,yes
+BK10250,Aitana Suárez,  asuarez89@example.com,774 591 361,Kenji,session,blackwork,shoulder,PC-2443,2024-07-05 16:00,completed,50.00,450.00,
+BK10088,Laura Gómez,  lgomez96@example.org,762-646-868,Vera,consultation,botanical,wrist,,2024-07-16 10:00,completed,30.00,0.00,yes
+BK10204,Noa Díaz,,+34 732 20 95 62,Vera,session,fine line,ankle,PC-1796,2024-07-16 10:30,completed,30.00,120.00,no
+BK10252,Aitana Suárez,,+34 774 59 13 61,Vera,session,blackwork,calf,PC-2443,2024-07-23 16:00,completed,30.00,450.00,yes
+BK10038,CARMEN SANCHEZ,Csanchez91@example.org ,696 111 414,Kenji,session,lettering,ribs,PC-9663,2024-07-24 10:00,completed,50.00,280.00,yes
+BK10360,Lucas Santos,Lucas_santos@example.com ,712 550 722,Vera,consultation,blackwork,ankle,,2024-07-25 19:00,completed,30.00,0.00,
+BK10373,LUCAS MORALES,LUCAS.MORALES74@EXAMPLE.COM,735 662 205,Lola,consultation,blackwork,forearm,,2024-07-27 13:00,completed,30.00,0.00,no
+BK10194,Adrián Díaz,  adrian.diaz@example.org,669 521 852,Lola,consultation,realism,shoulder,,2024-07-27 19:30,completed,50.00,0.00,yes
+BK10034,Álvaro Rodríguez,Alvaro.rodriguez@example.com ,0034684265867,Vera,session,botanical,shoulder,PC-1973,2024-07-28 18:00,no_show,50.00,120.00,yes
+BK10303,Claudia Pérez,claudia.perez@example.net,738 407 983,Kenji,session,lettering,calf,PC-8096,2024-07-29 13:30,completed,30.00,220.00,
+BK10193,Diego Sanz,Diego_sanz@example.org ,646-418-211,Kenji,session,lettering,calf,PC-4751,2024-08-01 18:00,completed,50.00,150.00,no
+BK10236,Mateo Garrido,MATEO_GARRIDO@EXAMPLE.ORG,656 439 733,Bastian,session,botanical,wrist,PC-3641,2024-08-03 13:00,no_show,30.00,450.00,yes
+BK10218,Claudia Sánchez,CLAUDIA_SANCHEZ@EXAMPLE.COM,790811055,Bastian,session,botanical,shoulder,PC-2699,2024-08-05 13:00,cancelled,30.00,180.00,
+BK10307,Andrea Fernández,Andrea.fernandez81@example.net ,728795063,Vera,session,botanical,wrist,PC-4029,2024-08-06 13:30,completed,30.00,150.00,no
+BK10111,Ana Ortiz,ana.ortiz@example.org,786408603,Kenji,session,lettering,back,PC-9698,2024-08-06 17:00,no_show,30.00,220.00,no
+BK10243,VALERIA ÁLVAREZ,valeria.alvarez21@example.net,630 692 279,Kenji,session,blackwork,calf,PC-6457,2024-08-08 19:00,completed,30.00,280.00,yes
+BK10251,Aitana Suárez,asuarez89@example.com,774 591 361,Vera,touch_up,blackwork,forearm,PC-2443,2024-08-14 16:00,completed,0.00,0.00,yes
+BK10009,Andrés  Garrido,andres_garrido@example.net,757511187,Bastian,session,botanical,ribs,PC-3610,2024-08-18 18:30,completed,30.00,90.00,no
+BK10049,Lucía Prieto,LUCIA.PRIETO@EXAMPLE.ORG,602 199 080,Bastian,session,neo-traditional,back,PC-3707,2024-08-21 19:00,completed,30.00,600.00,yes
+BK10046,Lucía Martín,lmartin889@example.com,737 466 868,Bastian,session,realism,wrist,PC-1746,2024-08-23 11:00,completed,30.00,90.00,yes
+BK10065,Carmen González,Carmen_gonzalez@example.org ,+34 777 64 28 52,Lola,session,blackwork,ribs,PC-6628,2024-08-30 19:30,completed,50.00,120.00,no
+BK10121,Ana Núñez,ana_nunez@example.org,632990947,Lola,session,lettering,calf,PC-1846,2024-09-05 11:30,completed,30.00,350.00,yes
+BK10073,Laura Blanco,lblanco88@example.net,611-811-731,Lola,session,fine line,shoulder,PC-3395,2024-09-08 12:30,cancelled,30.00,350.00,no
+BK10308,Andrea Fernández,andrea.fernandez81@example.net,728795063,Vera,touch_up,botanical,back,PC-4029,2024-09-19 13:30,completed,0.00,0.00,no
+BK10304,Claudia Pérez,claudia.perez@example.net,0034738407983,Kenji,session,lettering,shoulder,PC-8096,2024-09-21 13:30,completed,50.00,280.00,yes
+BK10146,Rubén Suárez,,633 424 918,Kenji,session,fine line,ankle,PC-9843,2024-09-21 16:00,completed,30.00,150.00,yes
+BK10146,Rubén Suárez,,633 424 918,Kenji,session,fine line,ankle,PC-9843,2024-09-21 16:00,completed,30.00,150.00,yes
+BK10368,Lucas Martín,Lmartin96@example.org ,758032889,Bastian,consultation,neo-traditional,ribs,,2024-09-28 10:00,no_show,30.00,0.00,yes
+BK10219,Claudia Sánchez,claudia_sanchez@example.com,790 811 055,Bastian,session,botanical,upper arm,PC-2699,2024-10-04 13:00,completed,50.00,120.00,yes
+BK10309,ANDREA FERNANDEZ,ANDREA.FERNANDEZ81@EXAMPLE.NET,0034728795063,Vera,session,botanical,calf,PC-4029,2024-10-04 13:30,completed,30.00,150.00,no
+BK10181,Nerea Ortega,  nerea.ortega@example.org,+34 646 13 61 72,Kenji,consultation,neo-traditional,ankle,,2024-10-07 10:30,completed,50.00,0.00,yes
+BK10288,PAULA RAMIREZ,PAULA.RAMIREZ51@EXAMPLE.COM,709 501 923,Bastian,session,botanical,ankle,PC-3288,2024-10-10 12:30,completed,30.00,450.00,yes
+BK10195,ADRIAN DIAZ,ADRIAN.DIAZ@EXAMPLE.ORG,669 521 852,Vera,session,realism,back,PC-4576,2024-10-11 19:30,completed,30.00,220.00,yes
+BK10327,Noa González,NOA.GONZALEZ@EXAMPLE.NET,681195081,Vera,session,neo-traditional,calf,PC-7869,2024-10-12 13:30,completed,30.00,120.00,
+BK10003,Begoña Castillo,Begona_castillo@example.net ,649 120 896,Vera,consultation,neo-traditional,upper arm,,2024-10-17 13:30,completed,50.00,0.00,yes
+BK10112,Ana Ortiz,ana.ortiz@example.org,(786) 408 603,Kenji,session,lettering,upper arm,PC-9698,2024-10-18 17:00,completed,30.00,150.00,no
+BK10244,Valeria Álvarez,,630692279,Vera,session,blackwork,wrist,PC-6457,2024-10-23 19:00,completed,30.00,350.00,yes
+BK10077,Nerea Cano,Nerea.cano11@example.org ,602 327 235,Vera,session,lettering,upper arm,PC-8594,2024-10-24 10:00,completed,50.00,220.00,yes
+BK10089,Laura Gómez,lgomez96@example.org,762 646 868,Kenji,session,botanical,wrist,PC-8699,2024-10-25 10:00,completed,30.00,120.00,yes
+BK10343,Sara Lozano,  familia.lozano20@example.net,0034720223308,Lola,consultation,fine line,upper arm,,2024-10-26 13:30,completed,50.00,0.00,yes
+BK10066,Carmen González,Cgonzalez614@example.net ,(777) 642 852,Lola,session,blackwork,shoulder,PC-6628,2024-10-26 19:30,completed,30.00,150.00,no
+BK10221,RAÚL CORTÉS,rcortes74@example.com,766956429,Bastian,session,lettering,back,PC-7920,2024-10-30 19:30,completed,50.00,150.00,yes
+BK10270,Sofía Castro,,+34 747 96 41 25,Bastian,consultation,botanical,calf,,2024-10-31 17:00,completed,50.00,0.00,
+BK10074,Laura Blanco,lblanco88@example.net,611811731,Lola,session,fine line,wrist,PC-3395,2024-11-06 12:30,completed,50.00,120.00,no
+BK10139,Leo Álvarez,LEO.ALVAREZ@EXAMPLE.ORG,0034689358162,Kenji,consultation,botanical,wrist,,2024-11-09 13:30,completed,50.00,0.00,yes
+BK10310,Andrea Fernández,ANDREA.FERNANDEZ81@EXAMPLE.NET,728 795 063,Vera,session,botanical,ribs,PC-4029,2024-11-19 13:30,completed,30.00,120.00,no
+BK10004,BEGOÑA CASTILLO,begona_castillo@example.net,649 120 896,Bastian,session,neo-traditional,calf,PC-3943,2024-11-19 13:30,completed,30.00,220.00,yes
+BK10182,Nerea Ortega,nortega465@example.net,+34 646 13 61 72,Kenji,session,neo-traditional,upper arm,PC-9725,2024-12-03 10:30,completed,30.00,600.00,yes
+BK10113,RAMÓN ALONSO,ramon.alonso@example.net,+34 736 13 36 39,Kenji,consultation,realism,upper arm,,2024-12-06 16:30,completed,50.00,0.00,
+BK10030,Rubén Suárez,ruben.suarez@example.org,642120898,Bastian,session,fine line,calf,PC-5125,2024-12-06 19:30,completed,50.00,120.00,yes
+BK10078,Nerea  Cano,nerea.cano11@example.org,0034602327235,Vera,touch_up,lettering,ribs,PC-8594,2024-12-11 10:00,completed,0.00,0.00,
+BK10237,Jorge García,jgarcia99@example.org,720594393,Kenji,consultation,realism,wrist,,2024-12-18 19:30,completed,50.00,0.00,no
+BK10024,PABLO DOMINGUEZ,,673607154,Kenji,consultation,fine line,ankle,,2024-12-20 10:30,completed,30.00,0.00,yes
+BK10196,Adrián Díaz,ADRIAN.DIAZ@EXAMPLE.ORG,669-521-852,Bastian,session,realism,ribs,PC-4576,2024-12-23 19:30,completed,50.00,120.00,yes
+BK10354,María Alonso,maria_alonso@example.org,769767600,Kenji,consultation,realism,shoulder,,2024-12-26 11:30,completed,50.00,0.00,yes
+BK10344,Sara Lozano,familia.lozano20@example.net,720223308,Bastian,session,fine line,ribs,PC-9336,2024-12-26 13:30,completed,30.00,220.00,yes
+BK10271,Sofía Castro,  scastro71@example.net,747964125,Bastian,session,botanical,calf,PC-7509,2024-12-26 17:00,cancelled,50.00,180.00,no
+BK10022,Irene Vázquez,IRENE_VAZQUEZ@EXAMPLE.COM,615 612 807,Kenji,consultation,fine line,forearm,,2024-12-27 18:30,completed,50.00,0.00,yes
+BK10075,Laura Blanco,lblanco88@example.net,+34 611 81 17 31,Lola,touch_up,fine line,upper arm,PC-3395,2025-01-01 12:30,completed,0.00,0.00,
+BK10153,Valeria Suárez,VALERIA.SUAREZ20@EXAMPLE.NET,754-208-278,Kenji,consultation,lettering,ribs,,2025-01-11 16:00,completed,50.00,0.00,
+BK10050,Marta Vázquez,mvazquez73@example.org,727 148 415,Bastian,consultation,neo-traditional,wrist,,2025-01-16 12:00,completed,50.00,0.00,no
+BK10076,Laura Blanco,  lblanco88@example.net,611 811 731,Lola,session,fine line,calf,PC-3395,2025-01-19 12:30,completed,30.00,180.00,no
+BK10023,Irene Vázquez,irene_vazquez@example.com,615 612 807,Kenji,session,fine line,wrist,PC-3655,2025-01-20 18:30,completed,50.00,450.00,yes
+BK10033,Tomás Muñoz,  tomas.munoz@example.net,0034726925029,Vera,session,blackwork,calf,PC-2847,2025-01-22 11:00,completed,50.00,90.00,yes
+BK10173,Claudia Lozano,CLAUDIA.LOZANO7@EXAMPLE.ORG,796470698,Lola,consultation,lettering,ribs,,2025-01-31 11:30,completed,30.00,0.00,no
+BK10114,Ramón Alonso,Ralonso501@example.net ,736 133 639,Kenji,session,realism,ankle,PC-6475,2025-02-06 16:30,completed,30.00,280.00,no
+BK10067,CARMEN GONZALEZ,cgonzalez614@example.net,+34 777 64 28 52,Bastian,session,blackwork,ankle,PC-6628,2025-02-11 19:30,completed,50.00,600.00,no
+BK10183,Nerea Ortega,Nortega465@example.net ,646 136 172,Kenji,session,neo-traditional,calf,PC-9725,2025-02-13 10:30,completed,30.00,600.00,yes
+BK10051,Marta Vázquez,mvazquez73@example.org,+34 727 14 84 15,Bastian,session,neo-traditional,shoulder,PC-5075,2025-02-17 12:00,completed,50.00,90.00,no
+BK10238,Jorge García,jgarcia99@example.org,720 594 393,Kenji,session,realism,back,PC-3709,2025-02-19 19:30,cancelled,50.00,350.00,no
+BK10239,Sofía Medina,  sofia_medina@example.net,(741) 648 648,Bastian,session,fine line,wrist,PC-1890,2025-03-08 11:30,completed,30.00,220.00,no
+BK10154,Valeria Suarez,VALERIA.SUAREZ20@EXAMPLE.NET,754-208-278,Kenji,session,lettering,upper arm,PC-8430,2025-03-15 16:00,completed,50.00,90.00,yes
+BK10350,Diego Santos,DIEGO_SANTOS@EXAMPLE.NET,793 472 660,Lola,consultation,fine line,forearm,,2025-03-22 12:30,no_show,50.00,0.00,
+BK10084,Íker Jiménez,,608 847 789,Vera,consultation,realism,upper arm,,2025-03-31 13:00,completed,50.00,0.00,no
+BK10155,VALERIA SUÁREZ,valeria.suarez20@example.net,754 208 278,Bastian,session,lettering,ribs,PC-8430,2025-04-05 16:00,completed,50.00,450.00,yes
+BK10332,David Ramos,dramos84@example.org,(767) 044 427,Lola,session,blackwork,wrist,PC-4827,2025-04-07 18:00,completed,50.00,600.00,yes
+BK10184,Nerea Ortega,  nortega465@example.net,646 136 172,Kenji,session,neo-traditional,upper arm,PC-9725,2025-04-08 10:30,completed,50.00,150.00,yes
+BK10371,Noa Delgado,noa.delgado73@example.org,694 924 352,Kenji,consultation,blackwork,wrist,,2025-04-12 18:00,completed,30.00,0.00,yes
+BK10371,Noa Delgado,noa.delgado73@example.org,694 924 352,Kenji,consultation,blackwork,wrist,,2025-04-12 18:00,completed,30.00,0.00,yes
+BK10186,Diego Ramos,dramos72@example.net,+34 646 81 33 43,Kenji,consultation,blackwork,upper arm,,2025-04-13 16:30,completed,30.00,0.00,
+BK10140,Leo Álvarez,LEO.ALVAREZ@EXAMPLE.ORG,689358162,Bastian,session,botanical,wrist,PC-8206,2025-04-18 13:30,completed,50.00,120.00,yes
+BK10279,TOMAS NUNEZ,,786029846,Vera,consultation,neo-traditional,forearm,,2025-04-24 17:30,completed,30.00,0.00,no
+BK10134,Inés Lozano,Ines.lozano@example.org ,+34 755 81 62 86,Kenji,session,blackwork,shoulder,PC-2314,2025-04-25 12:00,completed,50.00,90.00,yes
+BK10102,Begoña Rodríguez,Brodriguez95@example.net ,750191603,Bastian,consultation,lettering,back,,2025-04-30 17:00,completed,50.00,0.00,
+BK10031,RUBEN SUAREZ,RUBEN.SUAREZ@EXAMPLE.ORG,642-120-898,Bastian,session,fine line,forearm,PC-5125,2025-05-03 19:30,completed,30.00,450.00,yes
+BK10068,Carmen González,  cgonzalez614@example.net,0034777642852,Lola,session,blackwork,wrist,PC-6628,2025-05-04 19:30,completed,50.00,180.00,no
+BK10174,Claudia Lozano,claudia.lozano7@example.org,796 470 698,Lola,session,lettering,wrist,PC-1483,2025-05-06 11:30,completed,30.00,120.00,no
+BK10358,Andrea Suárez,andrea_suarez@example.net,+34 607 00 31 55,Vera,consultation,lettering,wrist,,2025-05-06 16:30,completed,50.00,0.00,
+BK10025,Pablo Domínguez,  pablo.dominguez@example.com,673 607 154,Lola,session,fine line,wrist,PC-9980,2025-05-08 10:30,completed,50.00,450.00,yes
+BK10085,ÍKER JIMÉNEZ,iker_jimenez@example.net,608 847 789,Vera,session,realism,back,PC-9114,2025-05-08 13:00,completed,30.00,450.00,no
+BK10141,Leo Álvarez,leo.alvarez@example.org,+34 689 35 81 62,Bastian,session,botanical,shoulder,PC-8206,2025-05-10 13:30,completed,50.00,350.00,yes
+BK10197,Nico Ramos,Nico_ramos@example.org ,668089627,Lola,consultation,botanical,shoulder,,2025-05-11 10:00,completed,30.00,0.00,yes
+BK10349,Ana Prieto,APRIETO87@EXAMPLE.ORG,641 256 491,Kenji,consultation,lettering,forearm,,2025-05-13 10:30,completed,30.00,0.00,yes
+BK10264,Diego Domínguez,ddominguez82@example.org,+34 695 62 46 49,Lola,consultation,realism,ankle,,2025-05-20 18:00,completed,50.00,0.00,no
+BK10205,Iván Cortés,icortes92@example.com,770520298,Kenji,consultation,neo-traditional,forearm,,2025-05-21 10:30,completed,30.00,0.00,
+BK10276,Martín Alonso,Martin_alonso@example.com ,0034787777417,Kenji,consultation,neo-traditional,ribs,,2025-06-03 16:30,completed,30.00,0.00,no
+BK10361,Martín Gutiérrez,,(740) 914 834,Bastian,consultation,fine line,back,,2025-06-04 17:00,no_show,30.00,0.00,yes
+BK10297,Rocío Fernández,FAMILIA.FERNANDEZ57@EXAMPLE.COM,637 672 300,Lola,consultation,fine line,wrist,,2025-06-06 10:30,completed,30.00,0.00,no
+BK10060,Ana  Rodríguez,  arodriguez97@example.net,646609711,Bastian,consultation,neo-traditional,back,,2025-06-08 19:00,completed,30.00,0.00,yes
+BK10005,Rocío Hernández,  rocio.hernandez@example.net,+34 606 45 48 92,Kenji,consultation,fine line,ankle,,2025-06-16 10:00,completed,50.00,0.00,yes
+BK10052,Marta Vázquez,mvazquez73@example.org,727 148 415,Bastian,session,neo-traditional,ribs,PC-5075,2025-06-17 12:00,completed,30.00,600.00,no
+BK10115,Ramón Alonso,ralonso501@example.net,736-133-639,Kenji,session,realism,ankle,PC-6475,2025-06-17 16:30,completed,50.00,350.00,no
+BK10362,ANDRES RUBIO,ANDRES_RUBIO@EXAMPLE.COM,782 488 408,Lola,consultation,blackwork,ankle,,2025-06-17 17:30,completed,50.00,0.00,yes
+BK10123,Sofía Ortega,,688413738,Vera,consultation,blackwork,ankle,,2025-06-17 19:30,completed,50.00,0.00,no
+BK10001,INES DOMINGUEZ,Idominguez98@example.net ,(791) 053 591,Vera,consultation,fine line,calf,,2025-06-18 17:30,completed,30.00,0.00,no
+BK10356,Tomás Ortiz,TORTIZ76@EXAMPLE.NET,(668) 848 884,Lola,consultation,blackwork,ribs,,2025-06-19 19:00,completed,30.00,0.00,yes
+BK10108,JORGE SANTOS,Jorge_santos@example.net ,640 541 847,Lola,session,blackwork,wrist,PC-8958,2025-06-19 19:30,completed,50.00,280.00,yes
+BK10032,Rubén Suárez,RUBEN.SUAREZ@EXAMPLE.ORG,642120898,Bastian,touch_up,fine line,ribs,PC-5125,2025-06-20 19:30,completed,0.00,0.00,yes
+BK10069,Carmen González,CGONZALEZ614@EXAMPLE.NET,777-642-852,Lola,touch_up,blackwork,upper arm,PC-6628,2025-06-24 19:30,completed,0.00,0.00,no
+BK10026,Pablo Domínguez,pablo.dominguez@example.com,673 607 154,Kenji,touch_up,fine line,upper arm,PC-9980,2025-06-30 10:30,completed,0.00,0.00,yes
+BK10103,Begoña Rodríguez,brodriguez95@example.net,750-191-603,Kenji,session,lettering,upper arm,PC-6311,2025-07-04 17:00,completed,30.00,350.00,no
+BK10086,Íker Jiménez,Iker_jimenez@example.net ,608 847 789,Vera,touch_up,realism,back,PC-9114,2025-07-07 13:00,completed,0.00,0.00,no
+BK10207,Andrea Ruiz,Andrea.ruiz@example.net ,(757) 309 418,Lola,consultation,realism,calf,,2025-07-11 18:00,completed,30.00,0.00,yes
+BK10156,VALERIA SUÁREZ,valeria.suarez20@example.net,754-208-278,Bastian,session,lettering,back,PC-8430,2025-07-12 16:00,cancelled,30.00,600.00,yes
+BK10187,Diego Ramos,,646813343,Kenji,session,blackwork,upper arm,PC-7807,2025-07-12 16:30,completed,30.00,350.00,yes
+BK10055,Daniel Álvarez,daniel_alvarez@example.org,796-269-145,Lola,session,neo-traditional,ankle,PC-4988,2025-07-14 11:30,completed,30.00,120.00,yes
+BK10094,Rocío Gutiérrez,rgutierrez74@example.net,(694) 638 487,Vera,consultation,blackwork,ankle,,2025-07-19 13:30,completed,30.00,0.00,yes
+BK10070,Iván Muñoz,ivan.munoz88@example.org,+34 724 32 04 48,Kenji,consultation,realism,wrist,,2025-07-22 18:00,completed,50.00,0.00,yes
+BK10185,Nerea Ortega,NORTEGA465@EXAMPLE.NET,646 136 172,Kenji,session,neo-traditional,calf,PC-9725,2025-07-26 10:30,completed,50.00,90.00,yes
+BK10295,Ruben Diaz,RUBEN.DIAZ96@EXAMPLE.COM,+34 744 77 99 98,Vera,session,fine line,forearm,PC-7459,2025-07-28 19:30,completed,50.00,280.00,yes
+BK10208,Andrea Ruiz,ANDREA.RUIZ@EXAMPLE.NET,757 309 418,Lola,session,realism,back,PC-8472,2025-07-31 18:00,completed,30.00,180.00,yes
+BK10106,AITANA FERNÁNDEZ,aitana.fernandez@example.com,605 884 268,Lola,consultation,neo-traditional,back,,2025-08-02 10:00,completed,50.00,0.00,
+BK10053,Marta Vázquez,mvazquez73@example.org,+34 727 14 84 15,Bastian,touch_up,neo-traditional,calf,PC-5075,2025-08-09 12:00,completed,0.00,0.00,no
+BK10280,Tomás Núñez,TOMAS.NUNEZ64@EXAMPLE.NET,786 029 846,Lola,session,neo-traditional,upper arm,PC-1395,2025-08-11 17:30,cancelled,30.00,180.00,no
+BK10061,Ana Rodríguez,arodriguez97@example.net,646 609 711,Bastian,session,neo-traditional,upper arm,PC-9964,2025-08-12 19:00,cancelled,50.00,600.00,
+BK10333,David Ramos,dramos84@example.org,767044427,Vera,session,blackwork,calf,PC-4827,2025-08-21 18:00,completed,30.00,180.00,
+BK10095,Rocío Gutiérrez,Rgutierrez74@example.net ,694638487,Vera,session,blackwork,calf,PC-5179,2025-08-22 13:30,completed,50.00,120.00,yes
+BK10083,Iván Rubio,irubio78@example.com,767231660,Vera,session,blackwork,wrist,PC-2480,2025-08-23 11:00,completed,50.00,600.00,yes
+BK10002,Inés Domínguez,Idominguez98@example.net ,791 053 591,Vera,session,fine line,ankle,PC-5994,2025-08-26 17:30,completed,50.00,180.00,no
+BK10242,Mateo Pérez,mateo_perez@example.net,(681) 054 487,Bastian,session,botanical,ankle,PC-9201,2025-08-26 17:30,completed,50.00,350.00,yes
+BK10265,Diego Domínguez,Ddominguez82@example.org ,695624649,Lola,session,realism,calf,PC-2473,2025-08-28 18:00,completed,30.00,90.00,no
+BK10157,Valeria Suárez,valeria.suarez20@example.net,754 208 278,Kenji,session,lettering,forearm,PC-8430,2025-08-29 16:00,completed,50.00,150.00,yes
+BK10298,Rocío Fernández,FAMILIA.FERNANDEZ57@EXAMPLE.COM,637 672 300,Kenji,session,fine line,back,PC-6013,2025-09-01 10:30,completed,50.00,120.00,
+BK10147,Sara Martín,SMARTIN94@EXAMPLE.ORG,777161364,Vera,consultation,lettering,calf,,2025-09-01 12:00,completed,30.00,0.00,
+BK10386,Begoña González,Begona.gonzalez46@example.org ,602 590 574,Vera,session,neo-traditional,upper arm,,2025-09-01 13:30,completed,50.00,450.00,no
+BK10277,Martín Alonso,Martin_alonso@example.com ,7877774,Kenji,session,neo-traditional,shoulder,PC-3473,2025-09-01 16:30,cancelled,50.00,600.00,no
+BK10107,Aitana Fernandez,afernandez909@example.org,605884268,Vera,session,neo-traditional,wrist,PC-6674,2025-09-03 10:00,no_show,50.00,280.00,yes
+BK10166,IVAN ROMERO,ivan.romero@example.net,0034762349503,Bastian,session,blackwork,ankle,PC-9312,2025-09-05 13:00,completed,50.00,600.00,yes
+BK10296,Rubén Díaz,ruben.diaz96@example.com,744779998,Bastian,touch_up,fine line,shoulder,PC-7459,2025-09-06 19:30,completed,0.00,0.00,yes
+BK10198,NICO RAMOS,nico_ramos@example.org,+34 668 08 96 27,Lola,session,botanical,shoulder,PC-1042,2025-09-09 10:00,completed,30.00,600.00,yes
+BK10389,Íker Jiménez,IKER_JIMENEZ@EXAMPLE.NET,+34 608 84 77 89,Vera,session,realism,shoulder,,2025-09-09 16:00,completed,30.00,600.00,no
+BK10206,IVÁN CORTÉS,,0034770520298,Vera,session,neo-traditional,ribs,PC-6492,2025-09-15 10:30,completed,50.00,220.00,no
+BK10281,Tomás Núñez,tomas.nunez64@example.net,786029846,Lola,session,neo-traditional,forearm,PC-1395,2025-09-18 17:30,completed,50.00,600.00,
+BK10056,Daniel Álvarez,daniel_alvarez@example.org,796269145,Bastian,session,neo-traditional,ribs,PC-4988,2025-09-30 11:30,completed,50.00,450.00,yes
+BK10071,Ivan Munoz,,0034724320448,Kenji,session,realism,wrist,PC-9095,2025-10-06 18:00,completed,50.00,450.00,yes
+BK10222,Inés Moreno,ines_moreno@example.net,0034642546773,Kenji,session,botanical,ankle,PC-8556,2025-10-09 12:00,completed,30.00,450.00,yes
+BK10167,Iván Romero,ivan.romero@example.net,+34 762 34 95 03,Bastian,touch_up,blackwork,ankle,PC-9312,2025-10-12 13:00,completed,0.00,0.00,
+BK10168,IVAN ROMERO,ivan.romero@example.net,762 349 503,Bastian,session,blackwork,ankle,PC-9312,2025-10-15 13:00,no_show,30.00,180.00,
+BK10125,Noa Ramos,Noa.ramos@example.org ,600 986 781,Bastian,session,realism,ankle,PC-7204,2025-10-18 19:00,completed,50.00,350.00,no
+BK10311,Marta Ramírez,mramirez97@example.com,720218158,Lola,consultation,botanical,back,,2025-10-24 18:30,completed,50.00,0.00,yes
+BK10006,Rocío Hernández,Rocio.hernandez@example.net ,606-454-892,Vera,session,fine line,ankle,PC-7880,2025-10-25 10:00,completed,30.00,600.00,yes
+BK10124,Sofía Ortega,SOFIA.ORTEGA@EXAMPLE.NET,0034688413738,Vera,session,blackwork,ribs,PC-8726,2025-10-25 19:30,completed,50.00,180.00,no
+BK10072,Iván Muñoz,ivan.munoz88@example.org,724320448,Kenji,session,realism,ribs,PC-9095,2025-10-26 18:00,completed,50.00,120.00,yes
+BK10109,Jorge Santos,  jorge_santos@example.net,+34 640 54 18 47,Lola,session,blackwork,back,PC-8958,2025-10-28 19:30,completed,50.00,220.00,yes
+BK10148,SARA MARTÍN,Smartin94@example.org ,0034777161364,Bastian,session,lettering,back,PC-6513,2025-10-31 12:00,completed,50.00,180.00,no
+BK10057,Daniel Álvarez,Daniel_alvarez@example.org ,0034796269145,Vera,touch_up,neo-traditional,ribs,PC-4988,2025-11-06 11:30,completed,0.00,0.00,yes
+BK10247,Óscar Santos,OSCAR.SANTOS57@EXAMPLE.COM,694 478 955,Kenji,consultation,lettering,upper arm,,2025-11-09 17:30,completed,30.00,0.00,yes
+BK10209,Andrea Ruiz,andrea.ruiz@example.net,0034757309418,Vera,session,realism,shoulder,PC-8472,2025-11-12 18:00,completed,30.00,220.00,yes
+BK10290,Tomás Sanz,Tomas_sanz@example.com ,610 667 225,Vera,consultation,lettering,wrist,,2025-11-29 12:00,completed,30.00,0.00,yes
+BK10169,Iván Romero,Ivan.romero@example.net ,762 349 503,Bastian,session,blackwork,back,PC-9312,2025-12-04 13:00,cancelled,30.00,350.00,yes
+BK10388,Iván Molina,,634 085 360,Kenji,session,realism,ribs,,2025-12-05 19:00,completed,30.00,450.00,no
+BK10090,María Morales,  maria.morales@example.com,776 228 285,Kenji,consultation,fine line,shoulder,,2025-12-06 11:00,completed,30.00,0.00,yes
+BK10188,Irene Serrano,ISERRANO98@EXAMPLE.COM,614 175 967,Kenji,consultation,fine line,upper arm,,2025-12-06 19:00,completed,30.00,0.00,no
+BK10007,Rocío Hernández,rocio.hernandez@example.net,606 454 892,Vera,touch_up,fine line,forearm,PC-7880,2025-12-07 10:00,completed,0.00,0.00,yes
+BK10341,Julia  Gómez,familia.gomez25@example.org,791 008 618,Lola,consultation,realism,forearm,,2025-12-11 13:30,completed,30.00,0.00,yes
+BK10328,Carmen Navarro,CARMEN.NAVARRO@EXAMPLE.COM,6701804,Vera,consultation,botanical,wrist,,2025-12-12 18:00,completed,30.00,0.00,yes
+BK10255,Gonzalo Núñez,GONZALO.NUNEZ25@EXAMPLE.NET,728258747,Vera,consultation,realism,forearm,,2025-12-24 10:00,completed,50.00,0.00,no
+BK10210,Andrea Ruiz,ANDREA.RUIZ@EXAMPLE.NET,757 309 418,Lola,touch_up,realism,wrist,PC-8472,2025-12-29 18:00,completed,0.00,0.00,yes
+BK10079,Gonzalo Romero,gonzalo.romero@example.com,(675) 436 380,Vera,consultation,fine line,ankle,,2026-01-02 18:00,completed,30.00,0.00,no
+BK10116,Jimena Blanco,jimena.blanco@example.org,765 545 651,Vera,session,realism,back,PC-3395,2026-01-05 13:30,completed,50.00,450.00,yes
+BK10289,Iván García,IGARCIA90@EXAMPLE.NET,632-342-886,Bastian,session,neo-traditional,ribs,PC-3443,2026-01-08 11:00,cancelled,30.00,90.00,yes
+BK10334,David Ramos,Dramos84@example.org ,767044427,Lola,session,blackwork,shoulder,PC-4827,2026-01-08 18:00,completed,50.00,450.00,yes
+BK10171,Iván Romero,Ivan.romero@example.net ,0034762349503,Kenji,session,blackwork,forearm,PC-9312,2026-01-11 13:00,completed,50.00,280.00,yes
+BK10189,Irene Serrano,iserrano98@example.com,614 175 967,Bastian,session,fine line,calf,PC-1211,2026-01-15 19:00,no_show,50.00,90.00,no
+BK10312,Marta Ramírez,Mramirez97@example.com ,720218158,Lola,session,botanical,ankle,PC-9994,2026-01-17 18:30,completed,30.00,450.00,yes
+BK10080,Gonzalo Romero,GROMERO132@EXAMPLE.ORG,675 436 380,Vera,session,fine line,shoulder,PC-8694,2026-01-24 18:00,completed,30.00,150.00,no
+BK10211,Andrea Ruiz,Andrea.ruiz@example.net ,757 309 418,Lola,session,realism,ankle,PC-8472,2026-01-24 18:00,completed,50.00,90.00,yes
+BK10335,DIEGO CASTRO,DIEGO.CASTRO@EXAMPLE.NET,(634) 118 166,Lola,session,blackwork,ribs,PC-3754,2026-01-26 18:30,completed,30.00,350.00,no
+BK10299,Rocío Fernández,FAMILIA.FERNANDEZ57@EXAMPLE.COM,+34 637 67 23 00,Lola,session,fine line,upper arm,PC-6013,2026-01-27 10:30,completed,50.00,90.00,
+BK10170,Iván Romero,Ivan.romero@example.net ,+34 762 34 95 03,Bastian,touch_up,blackwork,forearm,PC-9312,2026-01-27 13:00,completed,0.00,0.00,yes
+BK10217,Jorge Castillo,jorge.castillo99@example.net,+34 682 42 07 08,Vera,session,lettering,wrist,PC-6642,2026-01-31 11:00,completed,50.00,350.00,yes
+BK10248,Óscar Santos,OSCAR.SANTOS57@EXAMPLE.COM,694478955,Kenji,session,lettering,forearm,PC-4669,2026-02-01 17:30,completed,50.00,600.00,yes
+BK10063,David García,DGARCIA92@EXAMPLE.ORG,0034604449569,Kenji,consultation,lettering,wrist,,2026-02-02 12:00,completed,30.00,0.00,no
+BK10329,Carmen Navarro,carmen.navarro@example.com,+34 670 18 04 21,Vera,session,botanical,ribs,PC-2375,2026-02-07 18:00,completed,50.00,600.00,yes
+BK10081,Gonzalo Romero,GROMERO132@EXAMPLE.ORG,675 436 380,Kenji,session,fine line,back,PC-8694,2026-02-08 18:00,completed,50.00,600.00,no
+BK10355,Jimena Lozano,Jimena.lozano41@example.org ,(702) 201 736,Bastian,consultation,lettering,wrist,,2026-02-11 16:30,no_show,30.00,0.00,yes
+BK10135,Marcos Martín,marcos_martin@example.org,0034657625112,Vera,consultation,neo-traditional,forearm,,2026-02-16 18:30,completed,30.00,0.00,yes
+BK10091,María Morales,Maria.morales@example.com ,(776) 228 285,Kenji,session,fine line,back,PC-2498,2026-02-20 11:00,completed,30.00,220.00,yes
+BK10352,Íker Ramírez,IKER.RAMIREZ@EXAMPLE.ORG,685-413-798,Vera,consultation,fine line,forearm,,2026-02-23 16:00,completed,30.00,0.00,no
+BK10313,Marta Ramírez,MRAMIREZ97@EXAMPLE.COM,720 218 158,Lola,session,botanical,upper arm,PC-9994,2026-02-23 18:30,completed,50.00,220.00,yes
+BK10190,Irene Serrano,  iserrano98@example.com,614 175 967,Lola,touch_up,fine line,ribs,PC-1211,2026-02-23 19:00,completed,0.00,0.00,no
+BK10342,Julia Gómez,familia.gomez25@example.org,791008618,Kenji,session,realism,back,PC-8815,2026-02-24 13:30,no_show,30.00,120.00,yes
+BK10348,Leo Iglesias,  leo.iglesias38@example.net,759276137,Bastian,consultation,fine line,shoulder,,2026-03-05 13:00,completed,50.00,0.00,no
+BK10172,Iván Romero,IVAN.ROMERO@EXAMPLE.NET,762 349 503,Bastian,touch_up,blackwork,forearm,PC-9312,2026-03-09 13:00,completed,0.00,0.00,yes
+BK10149,Sara Martín,smartin94@example.org,777-161-364,Bastian,session,lettering,ribs,PC-6513,2026-03-15 12:00,completed,30.00,450.00,no
+BK10330,Carmen Navarro,CARMEN.NAVARRO@EXAMPLE.COM,670 180 421,Bastian,session,botanical,calf,PC-2375,2026-03-16 18:00,completed,50.00,350.00,yes
+BK10039,Iván Molina,Ivan.molina@example.org ,+34 634 08 53 60,Kenji,session,realism,calf,PC-9585,2026-03-17 11:30,completed,30.00,350.00,no
+BK10282,Paula Blanco,paula.blanco15@example.net,+34 628 16 72 17,Kenji,consultation,botanical,forearm,,2026-03-18 12:30,completed,30.00,0.00,
+BK10160,HUGO GUTIERREZ,hugo_gutierrez@example.net,719-220-310,Bastian,session,blackwork,shoulder,PC-1286,2026-04-04 12:00,completed,30.00,90.00,yes
+BK10136,Marcos Martín,Mmartin705@example.com ,+34 657 62 51 12,Bastian,session,neo-traditional,forearm,PC-3670,2026-04-04 18:30,completed,30.00,120.00,yes
+BK10117,Jimena Blanco,jimena.blanco@example.org,765545651,Vera,session,realism,calf,PC-3395,2026-04-05 13:30,completed,30.00,280.00,yes
+BK10256,Gonzalo Núñez,Gonzalo.nunez25@example.net ,728258747,Kenji,session,realism,ankle,PC-1036,2026-04-13 10:00,completed,30.00,600.00,no
+BK10291,Tomás Sanz,tomas_sanz@example.com,610 667 225,Bastian,session,lettering,calf,PC-8574,2026-04-15 12:00,completed,50.00,90.00,yes
+BK10064,DAVID GARCIA,  dgarcia92@example.org,(604) 449 569,Lola,session,lettering,calf,PC-6249,2026-04-16 12:00,completed,30.00,90.00,no
+BK10220,Begoña González,BEGONA.GONZALEZ46@EXAMPLE.ORG,602590574,Vera,session,neo-traditional,ankle,PC-7276,2026-04-18 17:00,completed,50.00,120.00,no
+BK10266,Lucía Serrano,LUCIA_SERRANO@EXAMPLE.ORG,600801748,Vera,consultation,botanical,back,,2026-04-19 11:00,completed,50.00,0.00,no
+BK10047,Rocío Castillo,ROCIO.CASTILLO67@EXAMPLE.COM,+34 707 83 89 16,Lola,consultation,lettering,wrist,,2026-04-25 11:30,completed,30.00,0.00,yes
+BK10305,Jorge Castillo,jcastillo95@example.com,678-054-732,Kenji,session,realism,shoulder,PC-6648,2026-04-25 17:00,completed,30.00,280.00,
+BK10345,Lucas Fernández,,747 257 064,Bastian,session,lettering,ribs,PC-3791,2026-04-28 10:30,completed,30.00,150.00,
+BK10040,Iván Molina,ivan.molina@example.org,634085360,Kenji,touch_up,realism,shoulder,PC-9585,2026-05-01 11:30,completed,0.00,0.00,no
+BK10191,IRENE SERRANO,  iserrano98@example.com,(614) 175 967,Kenji,session,fine line,calf,PC-1211,2026-05-05 19:00,completed,50.00,600.00,no
+BK10267,Lucía Serrano,lucia_serrano@example.org,+34 600 80 17 48,Kenji,session,botanical,ankle,PC-5067,2026-05-06 11:00,completed,50.00,450.00,no
+BK10223,Diego Medina,diego.medina@example.net,722 748 451,Lola,session,blackwork,ankle,PC-4907,2026-05-07 10:30,completed,50.00,350.00,no
+BK10137,Marcos Martín,mmartin705@example.com,657-625-112,Lola,session,neo-traditional,wrist,PC-3670,2026-05-21 18:30,completed,50.00,280.00,yes
+BK10283,Paula Blanco,Paula.blanco15@example.net ,628 167 217,Kenji,session,botanical,ribs,PC-9474,2026-05-25 12:30,completed,50.00,450.00,yes
+BK10178,DANIEL ORTIZ,daniel.ortiz@example.com,+34 784 10 86 35,Vera,consultation,botanical,calf,,2026-05-27 12:00,completed,30.00,0.00,no
+BK10346,Lucas Fernández,Familia.fernandez57@example.com ,747 257 064,Bastian,session,lettering,calf,PC-3791,2026-05-28 10:30,completed,30.00,600.00,yes
+BK10325,Ainhoa Ortega,AORTEGA99@EXAMPLE.COM,621-479-500,Bastian,session,neo-traditional,calf,PC-8252,2026-05-30 12:00,completed,30.00,220.00,no
+BK10292,Tomás Sanz,  tomas_sanz@example.com,610667225,Vera,touch_up,lettering,forearm,PC-8574,2026-06-02 12:00,completed,0.00,0.00,yes
+BK10268,Paula González,paula_gonzalez@example.net,(636) 147 926,Lola,consultation,neo-traditional,wrist,,2026-06-06 13:00,completed,30.00,0.00,no
+BK10378,Rubén Castro,RUBEN_CASTRO@EXAMPLE.NET,+34 743 99 33 57,Lola,consultation,fine line,ankle,,2026-06-09 19:00,completed,30.00,0.00,yes
+BK10347,Álvaro Rodríguez,ALVARO_RODRIGUEZ@EXAMPLE.NET,739-184-060,Kenji,consultation,neo-traditional,ribs,,2026-06-11 11:30,no_show,50.00,0.00,yes
+BK10092,María Morales,maria.morales@example.com,776 228 285,Kenji,session,fine line,shoulder,PC-2498,2026-06-13 11:00,completed,30.00,150.00,yes
+BK10041,Iván Molina,Ivan.molina@example.org ,634 085 360,Kenji,session,realism,ankle,PC-9585,2026-06-16 11:30,completed,30.00,450.00,no
+BK10150,Sara Martín,SMARTIN94@EXAMPLE.ORG,777 161 364,Bastian,session,lettering,wrist,PC-6513,2026-06-21 12:00,completed,30.00,450.00,no
+BK10142,Claudia Muñoz,  claudia.munoz@example.net,0034746241003,Kenji,session,lettering,upper arm,PC-6661,2026-06-21 19:30,completed,30.00,180.00,yes
+BK10258,Nerea Navarro,nnavarro99@example.net,612043600,Lola,session,botanical,shoulder,PC-5894,2026-06-27 13:30,completed,30.00,350.00,yes
+BK10382,Nerea Cano,NEREA.CANO11@EXAMPLE.ORG,+34 602 32 72 35,Vera,session,lettering,calf,,2026-06-30 11:30,completed,50.00,150.00,yes
+BK10093,Jorge Hernández,Jorge.hernandez@example.com ,729844571,Bastian,session,fine line,shoulder,PC-1809,2026-06-30 19:30,completed,30.00,90.00,yes
+BK10179,Daniel Ortiz,Dortiz102@example.com ,784-108-635,Bastian,session,botanical,upper arm,PC-2581,2026-07-01 12:00,completed,30.00,180.00,no
+BK10082,Gonzalo Romero,  gromero132@example.org,(675) 436 380,Vera,session,fine line,calf,PC-8694,2026-07-08 18:00,completed,50.00,600.00,no
+BK10082,Gonzalo Romero,  gromero132@example.org,(675) 436 380,Vera,session,fine line,calf,PC-8694,2026-07-08 18:00,completed,50.00,600.00,no
+BK10138,MARCOS MARTÍN,MMARTIN705@EXAMPLE.COM,+34 657 62 51 12,Bastian,session,neo-traditional,forearm,PC-3670,2026-07-14 18:30,completed,50.00,280.00,yes
+BK10151,Sara Martín,SMARTIN94@EXAMPLE.ORG,777 161 364,Bastian,session,lettering,ankle,PC-6513,2026-07-20 12:00,completed,50.00,120.00,no
+BK10269,Paula González,paula_gonzalez@example.net,636 147 926,Vera,session,neo-traditional,upper arm,PC-4612,2026-07-21 13:00,completed,30.00,350.00,no
+BK10385,RUBEN SUAREZ,ruben.suarez16@example.com,633424918,Vera,session,fine line,shoulder,,2026-07-28 11:30,completed,50.00,120.00,yes
+BK10161,Lucas Sanz,LSANZ95@EXAMPLE.COM,653377254,Kenji,session,neo-traditional,upper arm,PC-3532,2026-07-30 10:00,completed,50.00,120.00,no
+BK10324,Lucía Ramírez,LUCIA.RAMIREZ@EXAMPLE.NET,(704) 861 473,Vera,session,realism,wrist,PC-2690,2026-07-30 18:00,completed,50.00,600.00,no
+BK10027,Sergio Prieto,Sergio.prieto@example.com ,643705809,Vera,session,fine line,forearm,PC-9370,2026-08-01 12:30,completed,50.00,180.00,yes
+BK10284,Paula Blanco,paula.blanco15@example.net,628167217,Kenji,session,botanical,forearm,PC-9474,2026-08-05 12:30,completed,30.00,90.00,yes
+BK10314,Andrés Fernández,  andres.fernandez@example.net,0034725363953,Bastian,session,blackwork,shoulder,PC-2629,2026-08-09 13:00,completed,30.00,150.00,no
+BK10226,PAULA GUTIÉRREZ,pgutierrez90@example.com,784 579 372,Vera,consultation,botanical,ribs,,2026-08-13 13:00,completed,30.00,0.00,yes
+BK10215,Adrián Sanz,  adrian.sanz51@example.net,740436868,Lola,consultation,blackwork,forearm,,2026-08-13 16:30,completed,50.00,0.00,no
+BK10259,Nerea Navarro,,612 043 600,Vera,touch_up,botanical,calf,PC-5894,2026-08-22 13:30,completed,0.00,0.00,yes
+BK10042,Iván Molina,Ivan.molina@example.org ,+34 634 08 53 60,Kenji,session,realism,shoulder,PC-9585,2026-09-04 11:30,cancelled,30.00,280.00,
+BK10339,Adrián Fernández,ajimenez91@example.com,662 180 158,Kenji,session,lettering,calf,PC-7339,2026-09-13 18:00,no_show,50.00,150.00,yes
+BK10048,ROCIO CASTILLO,ROCIO.CASTILLO67@EXAMPLE.COM,707-838-916,Lola,session,lettering,upper arm,PC-1665,2026-09-17 11:30,completed,50.00,450.00,yes
+BK10180,Daniel Ortiz,dortiz102@example.com,784108635,Vera,session,botanical,upper arm,PC-2581,2026-09-17 12:00,completed,50.00,150.00,no
+BK10257,Laura Castro,lcastro91@example.org,786365488,Bastian,consultation,botanical,ankle,,2026-09-24 10:00,completed,50.00,0.00,yes
+BK10162,Lucas Sanz,LSANZ95@EXAMPLE.COM,(653) 377 254,Kenji,touch_up,neo-traditional,back,PC-3532,2026-09-27 10:00,completed,0.00,0.00,no
+BK10192,Irene Serrano,  iserrano98@example.com,(614) 175 967,Lola,session,fine line,calf,PC-1211,2026-10-02 19:00,completed,50.00,150.00,no
+BK10062,ADRIAN DOMINGUEZ,adrian.dominguez7@example.com,0034697643473,Vera,consultation,realism,calf,,2026-10-03 12:30,completed,50.00,0.00,yes
+BK10216,Adrián  Sanz,Adrian.sanz51@example.net ,740436868,Lola,session,blackwork,upper arm,PC-5184,2026-10-04 16:30,completed,50.00,450.00,no
+BK10260,Nerea Navarro,nnavarro99@example.net,612 043 600,Vera,session,botanical,upper arm,PC-5894,2026-10-15 13:30,completed,30.00,150.00,yes
+BK10028,Sergio Prieto,  sergio.prieto@example.com,643 705 809,Vera,session,fine line,calf,PC-9370,2026-10-20 12:30,completed,50.00,450.00,
+BK10152,GONZALO RUIZ,gruiz84@example.com,684 711 252,Bastian,consultation,realism,calf,,2026-10-20 18:00,completed,30.00,0.00,yes
+BK10143,MARTA NAVARRO,MARTA.NAVARRO80@EXAMPLE.NET,681117563,Bastian,consultation,botanical,back,,2026-10-21 18:30,completed,30.00,0.00,yes
+BK10392,Raúl Cortés,rcortes74@example.com,0034766956429,Bastian,session,lettering,calf,,2026-11-02 18:30,completed,30.00,150.00,yes
+BK10340,Adrián Fernández,Ajimenez91@example.com ,662 180 158,Kenji,session,lettering,forearm,PC-7339,2026-11-16 18:00,completed,30.00,450.00,
+BK10201,Irene Martínez,IRENE.MARTINEZ@EXAMPLE.NET,637-333-323,Lola,session,realism,upper arm,PC-6482,2026-11-22 11:30,completed,30.00,350.00,no
+BK10122,Adrián Sánchez,asanchez85@example.net,668 411 016,Bastian,session,blackwork,ribs,PC-4325,2026-11-22 17:00,completed,30.00,150.00,yes
+BK10144,Marta Navarro,laura.gomez@example,681-117-563,Vera,session,botanical,calf,PC-2175,2026-11-22 18:30,completed,30.00,350.00,yes
+BK10390,Lucía González,lgonzalez86@example.net,+34 653 45 49 31,Vera,session,lettering,ribs,,2026-11-25 13:30,completed,30.00,280.00,yes
+BK10029,Sergio Prieto,,643 705 809,Vera,touch_up,fine line,ribs,PC-9370,2026-11-28 12:30,completed,0.00,0.00,
+BK10175,Andrea Álvarez,Andrea.alvarez@example.net ,642798978,Vera,session,realism,wrist,PC-2683,2026-11-30 17:00,completed,30.00,180.00,no
+BK10379,Irene Martinez,Imartinez105@example.org ,637-333-323,Vera,session,realism,calf,,2026-12-22 11:30,completed,30.00,220.00,no
